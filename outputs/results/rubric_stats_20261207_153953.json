@@ -1,0 +1,120 @@
+{
+  "mean_by_pipeline": {
+    "direct": {
+      "pattern_match": 0.817,
+      "all_sql_valid": 1.0,
+      "judge_correctness": 3.217,
+      "judge_helpfulness": 3.733,
+      "seconds": 8.738,
+      "input_tokens": 10711.45,
+      "output_tokens": 305.6,
+      "total_tokens": 11017.05,
+      "cost_usd": 0.0
+    },
+    "translate": {
+      "pattern_match": 0.763,
+      "all_sql_valid": 1.0,
+      "judge_correctness": 3.22,
+      "judge_helpfulness": 3.559,
+      "seconds": 11.752,
+      "input_tokens": 11233.441,
+      "output_tokens": 407.881,
+      "total_tokens": 11641.322,
+      "cost_usd": 0.0
+    }
+  },
+  "mean_by_language_pipeline": {
+    "Igbo_direct": {
+      "pattern_match": 0.8,
+      "all_sql_valid": 1.0,
+      "judge_correctness": 3.033,
+      "judge_helpfulness": 3.6,
+      "seconds": 8.746,
+      "input_tokens": 11099.767,
+      "output_tokens": 306.933,
+      "total_tokens": 11406.7,
+      "cost_usd": 0.0
+    },
+    "Igbo_translate": {
+      "pattern_match": 0.828,
+      "all_sql_valid": 1.0,
+      "judge_correctness": 3.379,
+      "judge_helpfulness": 3.69,
+      "seconds": 11.913,
+      "input_tokens": 11708.138,
+      "output_tokens": 404.724,
+      "total_tokens": 12112.862,
+      "cost_usd": 0.0
+    },
+    "Yoruba_direct": {
+      "pattern_match": 0.833,
+      "all_sql_valid": 1.0,
+      "judge_correctness": 3.4,
+      "judge_helpfulness": 3.867,
+      "seconds": 8.729,
+      "input_tokens": 10323.133,
+      "output_tokens": 304.267,
+      "total_tokens": 10627.4,
+      "cost_usd": 0.0
+    },
+    "Yoruba_translate": {
+      "pattern_match": 0.7,
+      "all_sql_valid": 1.0,
+      "judge_correctness": 3.067,
+      "judge_helpfulness": 3.433,
+      "seconds": 11.596,
+      "input_tokens": 10774.567,
+      "output_tokens": 410.933,
+      "total_tokens": 11185.5,
+      "cost_usd": 0.0
+    }
+  },
+  "paired_tests": {
+    "mcnemar_pattern_match": {
+      "p_value": 1.0,
+      "table": [
+        [
+          33,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "mcnemar_all_sql_valid": {
+      "p_value": 1.0,
+      "table": [
+        [
+          44,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "wilcoxon_judge_correctness": {
+      "p_value": 0.5886,
+      "median_direct": 4.0,
+      "median_translate": 4.0
+    },
+    "wilcoxon_judge_helpfulness": {
+      "p_value": 0.9435,
+      "median_direct": 4.0,
+      "median_translate": 4.0
+    },
+    "wilcoxon_seconds": {
+      "p_value": 0.0,
+      "median_direct": 9.54,
+      "median_translate": 12.465
+    },
+    "wilcoxon_total_tokens": {
+      "p_value": 0.4415,
+      "median_direct": 11827.5,
+      "median_translate": 13178.0
+    }
+  }
+}

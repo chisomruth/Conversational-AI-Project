@@ -1,0 +1,32 @@
+== Mean by Pipeline ==
+ pipeline              direct  translate
+pattern_match          0.817      0.763
+all_sql_valid          1.000      1.000
+judge_correctness      3.217      3.220
+judge_helpfulness      3.733      3.559
+seconds                8.738     11.752
+input_tokens       10711.450  11233.441
+output_tokens        305.600    407.881
+total_tokens       11017.050  11641.322
+cost_usd               0.000      0.000
+
+== Mean by Language x Pipeline ==
+ language                Igbo                Yoruba           
+pipeline              direct  translate     direct  translate
+pattern_match          0.800      0.828      0.833      0.700
+all_sql_valid          1.000      1.000      1.000      1.000
+judge_correctness      3.033      3.379      3.400      3.067
+judge_helpfulness      3.600      3.690      3.867      3.433
+seconds                8.746     11.913      8.729     11.596
+input_tokens       11099.767  11708.138  10323.133  10774.567
+output_tokens        306.933    404.724    304.267    410.933
+total_tokens       11406.700  12112.862  10627.400  11185.500
+cost_usd               0.000      0.000      0.000      0.000
+
+== Paired Statistical Tests (N=44 turns) ==
+McNemar pattern_match: p=1.0000  table=[[33, 3], [3, 5]]
+McNemar all_sql_valid: p=1.0000  table=[[44, 0], [0, 0]]
+Wilcoxon judge_correctness: p=0.5886  median direct=4.000  median translate=4.000
+Wilcoxon judge_helpfulness: p=0.9435  median direct=4.000  median translate=4.000
+Wilcoxon seconds: p=0.0000  median direct=9.540  median translate=12.465
+Wilcoxon total_tokens: p=0.4415  median direct=11827.500  median translate=13178.000

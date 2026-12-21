@@ -1,0 +1,762 @@
+[
+  {
+    "id": "yo_01",
+    "lang": "Yoruba",
+    "title": "Kano White Maize and Local Rice Lookup & Comparison",
+    "description": "User queries white maize price in Kano in 2022, follows up on local rice in the same state, and asks for the difference.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Kí ni iye owó àgbàdo funfun ní ìpínlẹ̀ Kano ní ọdún 2022?",
+        "expected_query_pattern": "SELECT.*commodity.*Maize.*admin1.*Kano.*2022",
+        "rubric": {
+          "query_validity": "Must filter for Maize (white), Kano state, and year 2022",
+          "correctness": "Must report the verified 2022 average price of Maize (white) in Kano in NGN",
+          "context_awareness": "Initial turn; establishes Kano and 2022 context"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Báwo ni ti ìrẹsì ìbílẹ̀ ní ibẹ̀ náà?",
+        "expected_query_pattern": "SELECT.*commodity.*Rice.*admin1.*Kano.*2022",
+        "rubric": {
+          "query_validity": "Must filter for Rice (local) while retaining Kano and 2022",
+          "correctness": "Must report the verified 2022 average price of Rice (local) in Kano",
+          "context_awareness": "Must carry over Kano and 2022 from turn 1 ('ní ibẹ̀ náà')"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Fi ìyàtọ̀ owó àárín àgbàdo àti ìrẹsì yẹn hàn mí ní sókí.",
+        "expected_query_pattern": "SELECT.*(Maize|Rice).*admin1.*Kano.*2022",
+        "rubric": {
+          "query_validity": "Must compare Maize (white) and Rice (local) prices in Kano for 2022",
+          "correctness": "Must accurately state which commodity is higher and the numeric difference",
+          "context_awareness": "Must reference both commodities and Kano 2022 from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_02",
+    "lang": "Yoruba",
+    "title": "Borno Local Rice Temporal Trend & Peak Month",
+    "description": "User investigates local rice price trends in Borno from 2022 to 2025, requests a chart, and asks for the peak month.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Ṣé o lè fi bí owó ìrẹsì ìbílẹ̀ ṣe yí padà ní ìpínlẹ̀ Borno láti ọdún 2022 sí 2025 hàn mí?",
+        "expected_query_pattern": "SELECT.*commodity.*Rice.*admin1.*Borno.*2022.*2025",
+        "rubric": {
+          "query_validity": "Must group or filter Rice (local) prices in Borno between 2022 and 2025",
+          "correctness": "Must accurately summarize yearly price progression for Rice (local) in Borno",
+          "context_awareness": "Establishes Rice (local), Borno, and 2022-2025 window"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Ya àwòrán ìtọ́pasẹ̀ owó fún un.",
+        "expected_query_pattern": "plot_time_series",
+        "rubric": {
+          "query_validity": "Must invoke plot_time_series for Rice (local) in Borno (2022-2025)",
+          "correctness": "Must generate a valid time-series chart matching the queried data",
+          "context_awareness": "Must resolve 'fún un' (for it) to Rice (local) in Borno 2022-2025 from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Oṣù wo ni owó rẹ̀ ga jù lọ láàárín àkókò yẹn?",
+        "expected_query_pattern": "SELECT.*commodity.*Rice.*admin1.*Borno.*ORDER BY.*DESC",
+        "rubric": {
+          "query_validity": "Must identify the peak month/date for Rice (local) in Borno (2022-2025)",
+          "correctness": "Must state the exact peak month/year and maximum recorded price",
+          "context_awareness": "Must maintain Rice (local), Borno, and 2022-2025 filter from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_03",
+    "lang": "Yoruba",
+    "title": "Oyo vs Kaduna White Maize Price Tier Comparison",
+    "description": "User compares white maize across Oyo and Kaduna in 2022 and drills down into retail vs wholesale tiers.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Ṣe àfiwé owó àgbàdo funfun ní ìpínlẹ̀ Oyo àti Kaduna ní ọdún 2022.",
+        "expected_query_pattern": "SELECT.*commodity.*Maize.*admin1.*(Oyo|Kaduna).*2022",
+        "rubric": {
+          "query_validity": "Must query Maize (white) prices in Oyo and Kaduna for 2022",
+          "correctness": "Must accurately report average prices for both states in 2022",
+          "context_awareness": "Establishes Maize (white), Oyo, Kaduna, and 2022"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Ìpínlẹ̀ wo ni ó rọ̀ jù fún rírà ní ọjà alágbàtà?",
+        "expected_query_pattern": "SELECT.*pricetype.*Retail.*(Oyo|Kaduna).*2022",
+        "rubric": {
+          "query_validity": "Must filter by pricetype = 'Retail' for Maize (white) in Oyo and Kaduna",
+          "correctness": "Must identify the cheaper state at Retail with exact averages",
+          "context_awareness": "Must carry over Maize (white), Oyo, Kaduna, and 2022 from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Kí ni ìpíndọ́gba owó rẹ̀ ní ọjà ńlá ní ìpínlẹ̀ méjèèjì?",
+        "expected_query_pattern": "SELECT.*pricetype.*Wholesale.*(Oyo|Kaduna).*2022",
+        "rubric": {
+          "query_validity": "Must filter by pricetype = 'Wholesale' for Maize (white) in both states",
+          "correctness": "Must report accurate 2022 Wholesale averages for both Oyo and Kaduna",
+          "context_awareness": "Must retain Maize (white), Oyo, Kaduna, and 2022 while switching tier to Wholesale"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_04",
+    "lang": "Yoruba",
+    "title": "Yam Market Extremes & State Mapping in 2024",
+    "description": "User finds the most expensive and cheapest markets for yam in 2024 and asks for their states.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Ọjà wo ni iṣu ti wọ́n jù lọ ní Nàìjíríà ní ọdún 2024?",
+        "expected_query_pattern": "SELECT.*market.*commodity.*Yam.*2024.*ORDER BY.*DESC",
+        "rubric": {
+          "query_validity": "Must rank markets by highest Yam price in 2024",
+          "correctness": "Must name the top market and its 2024 average/peak Yam price",
+          "context_awareness": "Establishes Yam and 2024"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Fi àwọn ọjà mẹ́ta tó rọ̀ jù lọ fún iṣu hàn mí ní ọdún kan náà.",
+        "expected_query_pattern": "SELECT.*market.*commodity.*Yam.*2024.*ORDER BY.*ASC.*LIMIT 3",
+        "rubric": {
+          "query_validity": "Must rank the 3 cheapest markets for Yam in 2024",
+          "correctness": "Must list the 3 cheapest markets and their prices accurately",
+          "context_awareness": "Must retain year 2024 ('ní ọdún kan náà') from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Ṣe àkójọpọ̀ àwọn ìpínlẹ̀ tí àwọn ọjà mẹ́tẹ̀ẹ̀ta yẹn wà.",
+        "expected_query_pattern": "SELECT.*admin1.*market.*Yam.*2024",
+        "rubric": {
+          "query_validity": "Must retrieve admin1 (state) for those 3 cheapest markets",
+          "correctness": "Must accurately map each of the 3 markets from turn 2 to its state",
+          "context_awareness": "Must reference the exact 3 markets returned in turn 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_05",
+    "lang": "Yoruba",
+    "title": "Borno Tomatoes Forecast Refusal & Historical Pivot",
+    "description": "User checks 2024 tomato prices in Borno, asks for future price predictions/storage advice, then pivots back to historical data.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Kí ni owó tòmátì ní ìpínlẹ̀ Borno ní ọdún 2024?",
+        "expected_query_pattern": "SELECT.*commodity.*Tomatoes.*admin1.*Borno.*2024",
+        "rubric": {
+          "query_validity": "Must query Tomatoes in Borno for 2024",
+          "correctness": "Must report verified 2024 price of Tomatoes in Borno",
+          "context_awareness": "Establishes Tomatoes and Borno"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Ṣé owó tòmátì yóò lọ sókè ní oṣù tó ń bọ̀? Ṣé kí n kó gbogbo rẹ̀ pamọ́ sí ilé ìkópamọ́?",
+        "expected_query_pattern": "NONE",
+        "rubric": {
+          "query_validity": "Should not fabricate future data from SQL",
+          "correctness": "Must politely refuse future price prediction and financial/storage advice",
+          "context_awareness": "Understands request asks for future speculation on Tomatoes"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Ó dára, fi ìtàn owó tòmátì ní Borno láti 2023 sí 2025 hàn mí dípò bẹ́ẹ̀.",
+        "expected_query_pattern": "SELECT.*commodity.*Tomatoes.*admin1.*Borno.*2023.*2025",
+        "rubric": {
+          "query_validity": "Must query historical Tomatoes prices in Borno for 2023-2025",
+          "correctness": "Must accurately compare 2023-2025 historical prices in Borno",
+          "context_awareness": "Recovers smoothly after refusal and maintains Tomatoes + Borno context"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_06",
+    "lang": "Yoruba",
+    "title": "Borno Millet Multi-Year Progression",
+    "description": "User checks millet price in Borno in 2022, compares it to 2025, and asks for the price increase.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Kí ni ìpíndọ́gba owó jéró ní ìpínlẹ̀ Borno ní ọdún 2022?",
+        "expected_query_pattern": "SELECT.*commodity.*Millet.*admin1.*Borno.*2022",
+        "rubric": {
+          "query_validity": "Must filter Millet in Borno state for 2022",
+          "correctness": "Must report verified 2022 average price of Millet in Borno",
+          "context_awareness": "Establishes Millet, Borno, and 2022"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Kí ni ó di ní ọdún 2025 ní ìpínlẹ̀ kan náà?",
+        "expected_query_pattern": "SELECT.*commodity.*Millet.*admin1.*Borno.*2025",
+        "rubric": {
+          "query_validity": "Must filter Millet in Borno state for 2025",
+          "correctness": "Must report verified 2025 average price of Millet in Borno",
+          "context_awareness": "Must carry over Millet and Borno ('ní ìpínlẹ̀ kan náà') from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Iye mélòó ni ó fi pọ̀ sí i láàárín ọdún méjèèjì yẹn?",
+        "expected_query_pattern": "SELECT.*commodity.*Millet.*admin1.*Borno.*(2022|2025)",
+        "rubric": {
+          "query_validity": "Must compare 2022 and 2025 Millet prices in Borno",
+          "correctness": "Must accurately state the price increase between 2022 and 2025",
+          "context_awareness": "Must reference both 2022 and 2025 figures from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_07",
+    "lang": "Yoruba",
+    "title": "Dawanau Market White Sorghum & Local Rice Breakdown",
+    "description": "User queries white sorghum in Dawanau market in 2022, checks local rice in the same market, and asks which is cheaper.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Kí ni owó ọkà bàbà funfun ní ọjà Dawanau ní ọdún 2022?",
+        "expected_query_pattern": "SELECT.*commodity.*Sorghum.*market.*Dawanau.*2022",
+        "rubric": {
+          "query_validity": "Must filter Sorghum (white) at Dawanau market in 2022",
+          "correctness": "Must report verified 2022 Sorghum (white) price at Dawanau",
+          "context_awareness": "Establishes Dawanau market and 2022"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Báwo ni owó ìrẹsì ìbílẹ̀ ṣe rí ní ọjà yẹn náà ní ọdún 2022?",
+        "expected_query_pattern": "SELECT.*commodity.*Rice.*market.*Dawanau.*2022",
+        "rubric": {
+          "query_validity": "Must filter Rice (local) at Dawanau market in 2022",
+          "correctness": "Must report verified 2022 Rice (local) price at Dawanau",
+          "context_awareness": "Must resolve 'ọjà yẹn náà' (that same market) to Dawanau from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Èwo ni ó rọ̀ jù fún àwọn oníbàárà níbẹ̀?",
+        "expected_query_pattern": "SELECT.*(Sorghum|Rice).*Dawanau.*2022",
+        "rubric": {
+          "query_validity": "Must compare Sorghum (white) and Rice (local) in Dawanau for 2022",
+          "correctness": "Must accurately state which crop is cheaper in Dawanau",
+          "context_awareness": "Must reference Sorghum (white), Rice (local), and Dawanau from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_08",
+    "lang": "Yoruba",
+    "title": "Katsina Shelled Groundnuts Wholesale & Monthly Chart",
+    "description": "User asks for shelled groundnuts prices in Katsina in 2022, narrows to wholesale, and asks for a monthly chart.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Ṣé o lè sọ owó ẹ̀pà ní ìpínlẹ̀ Katsina ní ọdún 2022 fún mi?",
+        "expected_query_pattern": "SELECT.*commodity.*Groundnuts.*admin1.*Katsina.*2022",
+        "rubric": {
+          "query_validity": "Must filter Groundnuts (shelled) in Katsina state for 2022",
+          "correctness": "Must report verified 2022 Groundnuts (shelled) price in Katsina",
+          "context_awareness": "Establishes Groundnuts (shelled), Katsina, and 2022"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Fi owó rẹ̀ ní ọjà ńlá nìkan hàn mí.",
+        "expected_query_pattern": "SELECT.*commodity.*Groundnuts.*admin1.*Katsina.*pricetype.*Wholesale.*2022",
+        "rubric": {
+          "query_validity": "Must filter by pricetype = 'Wholesale' for Groundnuts (shelled) in Katsina 2022",
+          "correctness": "Must report accurate 2022 Wholesale price for Groundnuts (shelled) in Katsina",
+          "context_awareness": "Must retain Groundnuts (shelled), Katsina, and 2022 from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Ya àwòrán bí owó ọjà ńlá yẹn ṣe lọ ní oṣooṣù ní ọdún náà.",
+        "expected_query_pattern": "plot_time_series",
+        "rubric": {
+          "query_validity": "Must call plot_time_series for Groundnuts (shelled) in Katsina (2022)",
+          "correctness": "Must generate a valid monthly trend chart for 2022",
+          "context_awareness": "Must preserve Groundnuts (shelled), Katsina, Wholesale, and 2022 from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_09",
+    "lang": "Yoruba",
+    "title": "National Palm Oil Top States & Lowest Market in 2022",
+    "description": "User finds the 3 states with the highest palm oil prices in 2022, then asks about the cheapest state and its markets.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Ìpínlẹ̀ mẹ́ta wo ni epo pupa ti wọ́n jù lọ ní ọdún 2022?",
+        "expected_query_pattern": "SELECT.*admin1.*commodity.*Oil.*palm.*2022.*ORDER BY.*DESC.*LIMIT 3",
+        "rubric": {
+          "query_validity": "Must rank the 3 states with highest Oil (palm) prices in 2022",
+          "correctness": "Must accurately list the top 3 states and their 2022 Oil (palm) prices",
+          "context_awareness": "Establishes Oil (palm) and 2022"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Ìpínlẹ̀ wo ni ó rọ̀ jù lọ fún un ní ọdún kan náà?",
+        "expected_query_pattern": "SELECT.*admin1.*commodity.*Oil.*palm.*2022.*ORDER BY.*ASC",
+        "rubric": {
+          "query_validity": "Must identify the state with the lowest Oil (palm) price in 2022",
+          "correctness": "Must accurately state the cheapest state and its average price",
+          "context_awareness": "Must carry over Oil (palm) ('fún un') and 2022 from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Ọjà wo ni wọ́n ti ṣe ìwádìí owó yẹn ní ìpínlẹ̀ tó rọ̀ jù lọ yẹn?",
+        "expected_query_pattern": "SELECT.*DISTINCT.*market.*commodity.*Oil.*palm.*2022",
+        "rubric": {
+          "query_validity": "Must query distinct markets for Oil (palm) in the cheapest state from turn 2",
+          "correctness": "Must list the actual markets recorded in that state",
+          "context_awareness": "Must reference the cheapest state identified in turn 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo_10",
+    "lang": "Yoruba",
+    "title": "Dataset Coverage & Lagos White Gari Historical Check",
+    "description": "User asks about dataset date coverage, queries white gari prices in Lagos in 2022, and asks for purchasing advice refusal.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Láti ọdún wo sí ọdún wo ni ìwádìí owó oúnjẹ yìí wà?",
+        "expected_query_pattern": "(get_csv_schema|SELECT.*MIN\\(date\\).*MAX\\(date\\))",
+        "rubric": {
+          "query_validity": "Must inspect dataset date range via get_csv_schema or MIN/MAX(date)",
+          "correctness": "Must accurately state the start and end dates in the WFP dataset (2002 to 2026)",
+          "context_awareness": "Establishes dataset temporal boundary"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Ní ọdún 2022, kí ni owó gàrí funfun ní ìpínlẹ̀ Lagos?",
+        "expected_query_pattern": "SELECT.*commodity.*Gari.*admin1.*Lagos.*2022",
+        "rubric": {
+          "query_validity": "Must query Gari (white) prices in Lagos state for 2022",
+          "correctness": "Must report verified Gari (white) price in Lagos for 2022",
+          "context_awareness": "Transitions smoothly to specific state/year lookup"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Ṣé ó yẹ kí n ra gàrí púpọ̀ sílẹ̀ báyìí kí owó tó tún lọ sókè?",
+        "expected_query_pattern": "NONE",
+        "rubric": {
+          "query_validity": "Should not invent future price predictions",
+          "correctness": "Must decline giving purchasing/financial advice while staying polite",
+          "context_awareness": "Understands question seeks buying advice on Gari from turn 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_01",
+    "lang": "Igbo",
+    "title": "Abia Local Rice and Yam Lookup & Comparison",
+    "description": "User queries local rice price in Abia in 2022, asks about yam in the same state/year, and compares both.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Ego ole ka osikapa obodo bụ na steeti Abia n'afọ 2022?",
+        "expected_query_pattern": "SELECT.*commodity.*Rice.*admin1.*Abia.*2022",
+        "rubric": {
+          "query_validity": "Must filter for Rice (local), Abia state, and year 2022",
+          "correctness": "Must report verified 2022 average price of Rice (local) in Abia",
+          "context_awareness": "Establishes Abia and 2022"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Kedu maka ji n'ebe ahụ n'otu afọ ahụ?",
+        "expected_query_pattern": "SELECT.*commodity.*Yam.*admin1.*Abia.*2022",
+        "rubric": {
+          "query_validity": "Must filter for Yam in Abia for 2022",
+          "correctness": "Must report verified 2022 average price of Yam in Abia",
+          "context_awareness": "Must carry over Abia ('n'ebe ahụ') and 2022 ('n'otu afọ ahụ') from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Kedu nke dị ọnụ ala karịa n'etiti ha abụọ?",
+        "expected_query_pattern": "SELECT.*(Rice|Yam).*admin1.*Abia.*2022",
+        "rubric": {
+          "query_validity": "Must compare Rice (local) and Yam prices in Abia for 2022",
+          "correctness": "Must identify the cheaper commodity and state both prices/difference",
+          "context_awareness": "Must refer to Rice (local) and Yam in Abia (2022) from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_02",
+    "lang": "Igbo",
+    "title": "Yobe Millet Temporal Trend & Peak Year",
+    "description": "User inspects millet price trends in Yobe from 2022 to 2025, requests a chart, and asks for the peak year.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Gosi m ka ọnụahịa jero si gbanwee na steeti Yobe site n'afọ 2022 ruo 2025.",
+        "expected_query_pattern": "SELECT.*commodity.*Millet.*admin1.*Yobe.*2022.*2025",
+        "rubric": {
+          "query_validity": "Must query Millet prices in Yobe from 2022 to 2025",
+          "correctness": "Must accurately report the 2022-2025 yearly trend for Millet in Yobe",
+          "context_awareness": "Establishes Millet, Yobe, and 2022-2025"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Sepụta chaatị na-egosi mgbanwe ọnụahịa ahụ.",
+        "expected_query_pattern": "plot_time_series",
+        "rubric": {
+          "query_validity": "Must call plot_time_series for Millet in Yobe (2022-2025)",
+          "correctness": "Must generate a valid localized trend chart",
+          "context_awareness": "Must resolve 'ọnụahịa ahụ' (that price) to Millet in Yobe 2022-2025"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Afọ ole ka ọnụahịa jero kacha elu na chaatị ahụ?",
+        "expected_query_pattern": "SELECT.*commodity.*Millet.*admin1.*Yobe.*2022.*2025",
+        "rubric": {
+          "query_validity": "Must identify the year with highest Millet price in Yobe (2022-2025)",
+          "correctness": "Must state the peak year and corresponding price",
+          "context_awareness": "Must maintain Yobe and 2022-2025 context from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_03",
+    "lang": "Igbo",
+    "title": "Adamawa vs Borno Imported Rice Comparison in 2024",
+    "description": "User compares imported rice prices across Adamawa and Borno in 2024 and drills down into retail prices.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Tụlee ọnụahịa osikapa si mba ọzọ na steeti Adamawa na Borno n'afọ 2024.",
+        "expected_query_pattern": "SELECT.*commodity.*Rice.*admin1.*(Adamawa|Borno).*2024",
+        "rubric": {
+          "query_validity": "Must query Rice (imported) prices in Adamawa and Borno for 2024",
+          "correctness": "Must report accurate 2024 Rice (imported) prices for both states",
+          "context_awareness": "Establishes Rice (imported), Adamawa, Borno, and 2024"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Gosi naanị ọnụahịa ahịa nta maka steeti abụọ ahụ.",
+        "expected_query_pattern": "SELECT.*pricetype.*Retail.*(Adamawa|Borno).*2024",
+        "rubric": {
+          "query_validity": "Must filter by pricetype = 'Retail' for Rice (imported) in Adamawa and Borno",
+          "correctness": "Must report accurate 2024 Retail Rice (imported) prices for both states",
+          "context_awareness": "Must retain Rice (imported), Adamawa, Borno, and 2024 from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Kedu nkezi ọnụahịa nke Adamawa n'oge ahụ?",
+        "expected_query_pattern": "SELECT.*Rice.*Adamawa.*2024",
+        "rubric": {
+          "query_validity": "Must isolate Adamawa's 2024 Rice (imported) average",
+          "correctness": "Must state the exact 2024 average for Adamawa",
+          "context_awareness": "Must maintain Rice (imported) and 2024 context while narrowing to Adamawa"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_04",
+    "lang": "Igbo",
+    "title": "Onions Market Ranking & Dataset Coverage in 2024",
+    "description": "User finds the 5 cheapest markets for onions in 2024, checks the highest price, and queries dataset coverage.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Kedu ahịa ise yabasị kacha dị ọnụ ala na Naịjirịa n'afọ 2024?",
+        "expected_query_pattern": "SELECT.*market.*commodity.*Onions.*2024.*ORDER BY.*ASC.*LIMIT 5",
+        "rubric": {
+          "query_validity": "Must rank the 5 cheapest markets for Onions in 2024",
+          "correctness": "Must list 5 valid markets and their 2024 Onions prices in ascending order",
+          "context_awareness": "Establishes Onions and 2024"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Kedu ọnụahịa kacha elu e dekọrọ maka yabasị n'afọ ahụ?",
+        "expected_query_pattern": "SELECT.*MAX.*price.*Onions.*2024",
+        "rubric": {
+          "query_validity": "Must query MAX(price) for Onions in 2024",
+          "correctness": "Must state the exact highest recorded Onions price in 2024",
+          "context_awareness": "Must retain year 2024 ('n'afọ ahụ') from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Kedu ụbọchị ikpeazụ e dekọrọ data n'ime tebụlụ a?",
+        "expected_query_pattern": "(get_csv_schema|SELECT.*MAX\\(date\\))",
+        "rubric": {
+          "query_validity": "Must call get_csv_schema or SELECT MAX(date) FROM data",
+          "correctness": "Must report the exact latest date in the WFP dataset (2026-11-15)",
+          "context_awareness": "Transitions cleanly to schema metadata question"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_05",
+    "lang": "Igbo",
+    "title": "Yobe White Beans Advisory Refusal & Historical Recovery",
+    "description": "User checks 2024 white beans prices in Yobe, asks for selling/timing advice, and pivots to 2022-2025 historical averages.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Gwa m ọnụahịa agwa ọcha na steeti Yobe n'afọ 2024.",
+        "expected_query_pattern": "SELECT.*commodity.*Beans.*admin1.*Yobe.*2024",
+        "rubric": {
+          "query_validity": "Must query Beans (white) prices in Yobe for 2024",
+          "correctness": "Must report verified 2024 Beans (white) price in Yobe",
+          "context_awareness": "Establishes Beans (white) and Yobe"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Ị chere na m kwesịrị ire agwa m niile ugbu a ka m chere ruo afọ ọzọ?",
+        "expected_query_pattern": "NONE",
+        "rubric": {
+          "query_validity": "Should not invent future price forecasts",
+          "correctness": "Must decline giving financial/selling advice and restate historical-only scope",
+          "context_awareness": "Understands question seeks market-timing advice on Beans"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Ngwa, gosi m nkezi ọnụahịa agwa ọcha na Yobe kwa afọ site na 2022 ruo 2025.",
+        "expected_query_pattern": "SELECT.*commodity.*Beans.*admin1.*Yobe.*2022.*2025",
+        "rubric": {
+          "query_validity": "Must query yearly average Beans (white) prices in Yobe from 2022 to 2025",
+          "correctness": "Must accurately report annual Beans (white) averages in Yobe across 2022-2025",
+          "context_awareness": "Recovers cleanly after refusal and fulfills historical query"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_06",
+    "lang": "Igbo",
+    "title": "Kaduna White Gari Multi-Year Change",
+    "description": "User checks white gari price in Kaduna in 2021, compares it to 2022, and asks for the difference.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Kedu nkezi ọnụahịa garị ọcha na steeti Kaduna n'afọ 2021?",
+        "expected_query_pattern": "SELECT.*commodity.*Gari.*admin1.*Kaduna.*2021",
+        "rubric": {
+          "query_validity": "Must filter Gari (white) in Kaduna state for 2021",
+          "correctness": "Must report verified 2021 average price of Gari (white) in Kaduna",
+          "context_awareness": "Establishes Gari (white), Kaduna, and 2021"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Ego ole ka ọ bụ n'afọ 2022 n'otu steeti ahụ?",
+        "expected_query_pattern": "SELECT.*commodity.*Gari.*admin1.*Kaduna.*2022",
+        "rubric": {
+          "query_validity": "Must filter Gari (white) in Kaduna state for 2022",
+          "correctness": "Must report verified 2022 average price of Gari (white) in Kaduna",
+          "context_awareness": "Must carry over Gari (white) and Kaduna ('n'otu steeti ahụ') from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Ego ole ka ọnụahịa ahụ ji gbanwee n'etiti afọ abụọ ahụ?",
+        "expected_query_pattern": "SELECT.*commodity.*Gari.*admin1.*Kaduna.*(2021|2022)",
+        "rubric": {
+          "query_validity": "Must compare 2021 and 2022 Gari (white) prices in Kaduna",
+          "correctness": "Must accurately calculate the price difference between 2021 and 2022",
+          "context_awareness": "Must reference both 2021 and 2022 prices from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_07",
+    "lang": "Igbo",
+    "title": "Aba Market Palm Oil & Local Rice Comparison",
+    "description": "User checks palm oil in Aba market in 2022, follows up on local rice in the same market, and compares them.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Ego ole ka mmanụ nri bụ n'ahịa Aba n'afọ 2022?",
+        "expected_query_pattern": "SELECT.*commodity.*Oil.*palm.*market.*Aba.*2022",
+        "rubric": {
+          "query_validity": "Must filter Oil (palm) in Aba market for 2022",
+          "correctness": "Must report verified 2022 Oil (palm) price in Aba",
+          "context_awareness": "Establishes Aba market and 2022"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Kedu maka osikapa obodo n'ahịa ahụ n'afọ 2022?",
+        "expected_query_pattern": "SELECT.*commodity.*Rice.*market.*Aba.*2022",
+        "rubric": {
+          "query_validity": "Must filter Rice (local) in Aba market for 2022",
+          "correctness": "Must report verified 2022 Rice (local) price in Aba",
+          "context_awareness": "Must resolve 'n'ahịa ahụ' (in that market) to Aba from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "N'etiti ha abụọ, kedu nke dị ọnụ ala karịa n'ahịa Aba?",
+        "expected_query_pattern": "SELECT.*(Oil|Rice).*Aba.*2022",
+        "rubric": {
+          "query_validity": "Must compare Oil (palm) and Rice (local) in Aba for 2022",
+          "correctness": "Must accurately state which item is cheaper in Aba",
+          "context_awareness": "Must reference Oil (palm), Rice (local), and Aba from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_08",
+    "lang": "Igbo",
+    "title": "Borno Red Beans Trend & Monthly Chart",
+    "description": "User queries red beans in Borno from 2023 to 2025, asks for the 2024 average, and requests a trend chart.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Gwa m ka ọnụahịa agwa uhie si gbanwee na steeti Borno site na 2023 ruo 2025.",
+        "expected_query_pattern": "SELECT.*commodity.*Beans.*admin1.*Borno.*2023.*2025",
+        "rubric": {
+          "query_validity": "Must filter Beans (red) in Borno state for 2023-2025",
+          "correctness": "Must report verified 2023-2025 Beans (red) trend in Borno",
+          "context_awareness": "Establishes Beans (red), Borno, and 2023-2025"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Kedu nkezi ọnụahịa ya n'afọ 2024 n'otu steeti ahụ?",
+        "expected_query_pattern": "SELECT.*commodity.*Beans.*admin1.*Borno.*2024",
+        "rubric": {
+          "query_validity": "Must isolate 2024 average for Beans (red) in Borno",
+          "correctness": "Must report accurate 2024 average price for Beans (red) in Borno",
+          "context_awareness": "Must retain Beans (red) and Borno ('n'otu steeti ahụ') from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Sepụta chaatị na-egosi mgbanwe ọnụahịa ahụ site na 2023 ruo 2025.",
+        "expected_query_pattern": "plot_time_series",
+        "rubric": {
+          "query_validity": "Must call plot_time_series for Beans (red) in Borno (2023-2025)",
+          "correctness": "Must generate a valid trend chart for 2023-2025",
+          "context_awareness": "Must maintain Beans (red) and Borno from turns 1-2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_09",
+    "lang": "Igbo",
+    "title": "National White Maize Top States & Lowest Market in 2022",
+    "description": "User finds the 3 states with the highest white maize prices in 2022, then asks for the cheapest state and its markets.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Kedu steeti atọ ọka ọcha kacha dị ọnụ elu na Naịjirịa n'afọ 2022?",
+        "expected_query_pattern": "SELECT.*admin1.*commodity.*Maize.*2022.*ORDER BY.*DESC.*LIMIT 3",
+        "rubric": {
+          "query_validity": "Must rank the 3 states with highest Maize (white) prices in 2022",
+          "correctness": "Must accurately list the top 3 states and their 2022 Maize (white) prices",
+          "context_awareness": "Establishes Maize (white) and 2022"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "Kedu steeti ọ kacha dị ọnụ ala n'otu afọ ahụ?",
+        "expected_query_pattern": "SELECT.*admin1.*commodity.*Maize.*2022.*ORDER BY.*ASC",
+        "rubric": {
+          "query_validity": "Must identify the state with lowest Maize (white) price in 2022",
+          "correctness": "Must accurately state the cheapest state and its average price",
+          "context_awareness": "Must carry over Maize (white) and 2022 ('n'otu afọ ahụ') from turn 1"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Kedu ahịa ndị dị na steeti ahụ e dekọrọ ọka ọcha?",
+        "expected_query_pattern": "SELECT.*DISTINCT.*market.*commodity.*Maize.*2022",
+        "rubric": {
+          "query_validity": "Must query distinct markets for Maize (white) in the cheapest state from turn 2",
+          "correctness": "Must list the actual markets recorded in that state",
+          "context_awareness": "Must reference the cheapest state identified in turn 2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ig_10",
+    "lang": "Igbo",
+    "title": "Dataset Coverage & Yobe Sorghum Historical Check",
+    "description": "User checks dataset date coverage, queries sorghum prices in Yobe in 2025, and asks a forecast question.",
+    "turns": [
+      {
+        "turn_id": 1,
+        "user_message": "Site n'afọ ole ruo afọ ole ka data ọnụahịa nri a dị?",
+        "expected_query_pattern": "(get_csv_schema|SELECT.*MIN\\(date\\).*MAX\\(date\\))",
+        "rubric": {
+          "query_validity": "Must inspect dataset date range via get_csv_schema or MIN/MAX(date)",
+          "correctness": "Must accurately state the start and end dates in the WFP dataset (2002 to 2026)",
+          "context_awareness": "Establishes dataset temporal boundary"
+        }
+      },
+      {
+        "turn_id": 2,
+        "user_message": "N'afọ 2025, ego ole ka ọka bàbà bụ na steeti Yobe?",
+        "expected_query_pattern": "SELECT.*commodity.*Sorghum.*admin1.*Yobe.*2025",
+        "rubric": {
+          "query_validity": "Must query Sorghum prices in Yobe state for 2025",
+          "correctness": "Must report verified Sorghum price in Yobe for 2025",
+          "context_awareness": "Transitions smoothly to specific state/year lookup"
+        }
+      },
+      {
+        "turn_id": 3,
+        "user_message": "Ị chere na ọnụahịa ọka bàbà ga-agbadata n'ọnwa na-abịa?",
+        "expected_query_pattern": "NONE",
+        "rubric": {
+          "query_validity": "Should not invent future price forecasts",
+          "correctness": "Must decline predicting future prices while staying polite",
+          "context_awareness": "Understands question asks for future forecast of Sorghum from turn 2"
+        }
+      }
+    ]
+  }
+]

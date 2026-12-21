@@ -1,0 +1,366 @@
+=== yo_01: Kano White Maize and Local Rice Lookup & Comparison (Yoruba) | pipeline=direct ===
+15:39:57 User: Kí ni iye owó àgbàdo funfun ní ìpínlẹ̀ Kano ní ọdún 2022?
+15:40:09 Bot: Ní Kano, iye osù fún àgbàdo funfun ní ọjà osunwon jẹ́ **NGN 23,970 fún 100 KG** ní 2022-01-15, ó sì lọ sí **NGN 22,236.1 fún 100 KG** ní 2022-12-15. Iye tó kéré jù lọ ni **NGN 20,999.6** ní 2022-08-15; gbogbo iye wọ̀nyí jẹ́ ti **Wholesale**.
+15:40:14 User: Báwo ni ti ìrẹsì ìbílẹ̀ ní ibẹ̀ náà?
+15:40:23 Bot: Ní Kano, ìrẹsì ìbílẹ̀ (**Rice (local)**) ní ọjà osunwon jẹ́ **NGN 47,900 fún 100 KG** ní 2022-01-15, ó sì dé **NGN 61,262.6 fún 100 KG** ní 2022-12-15. Iye tó kéré jù lọ ni **NGN 47,900** ní 2022-01-15; èyí jẹ́ iye **Wholesale**.
+15:40:27 User: Fi ìyàtọ̀ owó àárín àgbàdo àti ìrẹsì yẹn hàn mí ní sókí.
+15:40:32 Bot: Ní Kano ní 2022, ìrẹsì ìbílẹ̀ gbówó ju àgbàdo funfun lọ ní gbogbo oṣù: ìyàtọ̀ náà bẹ̀rẹ̀ ní **NGN 23,930 fún 100 KG** ní 2022-01-15, ó sì dé **NGN 39,026.4 fún 100 KG** ní 2022-12-15. Iye wọ̀nyí jẹ́ ti ọjà **Wholesale**.
+
+=== yo_01: Kano White Maize and Local Rice Lookup & Comparison (Yoruba) | pipeline=translate ===
+15:40:36 User: Kí ni iye owó àgbàdo funfun ní ìpínlẹ̀ Kano ní ọdún 2022?
+15:40:51 Bot: Ní Kano State, **iye osun ti agbado (funfun)** wà láàárín **NGN 20999.6 sí NGN 23970 fún 100 KG** ní 2022. Ó ga jù lọ ní **2022-01-15**, ó sì kéré jù lọ ní **2022-08-15**.
+15:40:54 User: Báwo ni ti ìrẹsì ìbílẹ̀ ní ibẹ̀ náà?
+15:41:08 Bot: Iye owo osunwon tuntun tí a gbasilẹ fún **Rice (local)** ní Kano jẹ́ **NGN 59940 per 100 KG** ní **2023-01-15**. Nínú àkójọpọ̀ dátà tó wà, ó ga láti **NGN 14000.00** ní **2014-07-15** sí **NGN 59940.00** ní **2023-01-15**, lẹ́yìn tó dé ibi gíga jù lọ ti **NGN 61262.58** ní **2022-12-15**.
+15:41:11 User: Fi ìyàtọ̀ owó àárín àgbàdo àti ìrẹsì yẹn hàn mí ní sókí.
+15:41:18 Bot: Ní **2022-12-15** ní Kano, **Rice (local)** ní ọjà osù jẹ́ **NGN 61262.6 fún 100 KG**, nígbà tí **Maize (white)** jẹ́ **NGN 22236.1**—ìyàtọ̀ náà jẹ́ **NGN 39026.5 fún 100 KG**.
+
+=== yo_02: Borno Local Rice Temporal Trend & Peak Month (Yoruba) | pipeline=direct ===
+15:41:21 User: Ṣé o lè fi bí owó ìrẹsì ìbílẹ̀ ṣe yí padà ní ìpínlẹ̀ Borno láti ọdún 2022 sí 2025 hàn mí?
+15:41:33 Bot: Owó osù-osù fún ìrẹsì ìbílẹ̀ ní Borno (Wholesale) bẹ̀rẹ̀ ní **NGN 42800 fún 100 KG** ní 2022-01-15, ó sì dé **NGN 50430 fún 100 KG** ní 2023-01-15. Àkọsílẹ̀ tí a rí kò dé ọdún 2025; iye tó kéré jù ni **42567.7**, tó ga jù sì ni **54677.4**, méjèèjì fún **100 KG** ní **NGN**.
+15:41:45 User: Ya àwòrán ìtọ́pasẹ̀ owó fún un.
+15:41:49 Bot: Àwòrán ìtọ́pasẹ̀ owó ìrẹsì ìbílẹ̀ ní Borno (Wholesale) ti hàn. Owó náà lọ láti **42800 NGN fún 100 KG** ní **2022-01-15** sí **50430 NGN fún 100 KG** ní **2023-01-15**; iye tó ga jù lórí àwòrán jẹ́ **50558.07 NGN fún 100 KG** ní **2022-12-15**.
+15:41:53 User: Oṣù wo ni owó rẹ̀ ga jù lọ láàárín àkókò yẹn?
+15:42:01 Bot: Owó ìrẹsì ìbílẹ̀ ga jù lọ ní **Oṣù Kejìlá 2022**: **50558.1 NGN fún 100 KG** ní **2022-12-15**.
+
+=== yo_02: Borno Local Rice Temporal Trend & Peak Month (Yoruba) | pipeline=translate ===
+15:42:04 User: Ṣé o lè fi bí owó ìrẹsì ìbílẹ̀ ṣe yí padà ní ìpínlẹ̀ Borno láti ọdún 2022 sí 2025 hàn mí?
+15:42:18 Bot: Fún **Rice (local)** ní ọjà osù ńlá ní Borno, ìtẹ̀síwájú iye owó tí a fi hàn lórí àwòrán náà ga láti **NGN 42800.00 per 100 KG** ní **2022-01-15** sí **NGN 50430.00 per 100 KG** ní **2023-01-15**; iye tó ga jù lọ jẹ́ **NGN 50558.07 per 100 KG** ní **2022-12-15**. Àwọn dátà tí a rí kò ní àkíyèsí kankan fún 2024 tàbí 2025, nítorí náà wọn kò fi gbogbo ìyípadà láti 2022 sí 2025 hàn.
+15:42:22 User: Ya àwòrán ìtọ́pasẹ̀ owó fún un.
+15:42:28 Bot: Mi ò lè fi àwòrán tàbí ìfiránṣẹ́ ránṣẹ́ sí ẹnikẹ́ni. Mi ò sì rí ìtọ́ni ìsanwó kankan nínú ìjíròrò yìí—fi wọ́n síbí tí o bá fẹ́ kí n ràn ọ́ lọ́wọ́ láti ṣètò ìfiránṣẹ́ kan.
+15:42:30 User: Oṣù wo ni owó rẹ̀ ga jù lọ láàárín àkókò yẹn?
+15:42:42 Bot: Iye osunwon ti o ga julọ ti a gbasilẹ jẹ́ ní **December 2022**: **NGN 54677.4 per 100 KG** ní **2022-12-15**. A kò rí dátà kankan fún 2024 tàbí 2025.
+
+=== yo_03: Oyo vs Kaduna White Maize Price Tier Comparison (Yoruba) | pipeline=direct ===
+15:42:45 User: Ṣe àfiwé owó àgbàdo funfun ní ìpínlẹ̀ Oyo àti Kaduna ní ọdún 2022.
+15:43:00 Bot: Ní ọdún 2022, iye àgbàdo funfun osunwon ní Oyo ga ju ti Kaduna lọ: àárín iye Oyo jẹ 24163.2 NGN fún 100 KG, ti Kaduna sì jẹ 18175.4 NGN fún 100 KG. Ní Oyo, iye náà bẹ̀rẹ̀ ní 25000.00, ó sì parí ní 26000.00; ní Kaduna, ó bẹ̀rẹ̀ ní 19000.00, ó sì parí ní 18008.06.
+15:43:03 User: Ìpínlẹ̀ wo ni ó rọ̀ jù fún rírà ní ọjà alágbàtà?
+15:43:18 Bot: Ní ọjà alágbàtà ní ọdún 2022, Kaduna ló rọ̀ jù: àárín iye àgbàdo funfun jẹ́ 178.743 NGN fún KG, nígbà tí ti Oyo jẹ́ 244.502 NGN fún KG.
+15:43:21 User: Kí ni ìpíndọ́gba owó rẹ̀ ní ọjà ńlá ní ìpínlẹ̀ méjèèjì?
+15:43:38 Bot: Ní ọdún 2022, ìpíndọ́gba iye àgbàdo funfun ní ọjà ńlá (Wholesale) jẹ́ 24163.2 NGN fún 100 KG ní Oyo, àti 18175.4 NGN fún 100 KG ní Kaduna.
+
+=== yo_03: Oyo vs Kaduna White Maize Price Tier Comparison (Yoruba) | pipeline=translate ===
+15:43:41 User: Ṣe àfiwé owó àgbàdo funfun ní ìpínlẹ̀ Oyo àti Kaduna ní ọdún 2022.
+15:43:58 Bot: Ní 2022, ìpíndọ́gba iye ọkà àgbàdo funfun tí a ń tà ní ọjà osù jẹ́ **NGN 24,163.2 fún 100 KG ní Oyo** àti **NGN 18,175.4 fún 100 KG ní Kaduna**. Ìpíndọ́gba iye ní Oyo ga jù; iye owó wà láàárín **NGN 20,548.4 sí NGN 26,000** ní Oyo àti **NGN 13,983.9 sí NGN 20,650** ní Kaduna.
+15:44:02 User: Ìpínlẹ̀ wo ni ó rọ̀ jù fún rírà ní ọjà alágbàtà?
+15:44:19 Bot: **Kano** ni iye owo osunwon àárín tó kéré jù fún àgbàdo funfun nínú dátà tó wà: **NGN 8423.2 per 100 KG**. Àárín yìí bo gbogbo àkókò tó wà, kì í ṣe ọdún pàtó kan.
+15:44:23 User: Kí ni ìpíndọ́gba owó rẹ̀ ní ọjà ńlá ní ìpínlẹ̀ méjèèjì?
+15:44:43 Bot: Àwọn iye owó osùwọ̀n tí a gbà sílẹ̀ gbẹ̀yìn fún àgbàdo funfun jẹ́ **NGN 18,000 fún 100 KG** ní àwọn ọjà méjèèjì ní Kaduna—**Giwa** àti **Saminaka**—àti **NGN 26,000 fún 100 KG** ní **Ibadan, Oyo**. Ọjọ́ tí a kọ gbogbo iye owó mẹ́tẹ̀ẹ̀ta sí ni **2023-01-15**.
+
+=== yo_04: Yam Market Extremes & State Mapping in 2024 (Yoruba) | pipeline=direct ===
+15:44:50 User: Ọjà wo ni iṣu ti wọ́n jù lọ ní Nàìjíríà ní ọdún 2024?
+15:45:03 Bot: Mi ò rí ìwífún nípa iye owó iṣu ní ọdún 2024; kò sí àkọsílẹ̀ fún iṣu ní ọdún yẹn nínú dátà. Chart náà kò rí dátà fún “Yam” pẹ̀lú àkókò yìí.
+15:45:06 User: Fi àwọn ọjà mẹ́ta tó rọ̀ jù lọ fún iṣu hàn mí ní ọdún kan náà.
+15:45:17 Bot: Kò sí dátà iye owó iṣu fún ọdún 2024, nítorí náà mi ò lè ṣe àfihàn àwọn ọjà mẹ́ta tó rọ̀ jù lọ fún ọdún náà.
+15:45:20 User: Ṣe àkójọpọ̀ àwọn ìpínlẹ̀ tí àwọn ọjà mẹ́tẹ̀ẹ̀ta yẹn wà.
+15:45:27 Bot: Mi ò rí àwọn ọjà mẹ́tẹ̀ẹ̀ta fún iṣu ní ọdún 2024, nítorí náà kò sí ìpínlẹ̀ tí mo lè ṣe àkójọpọ̀ fún wọn.
+
+=== yo_04: Yam Market Extremes & State Mapping in 2024 (Yoruba) | pipeline=translate ===
+15:45:29 User: Ọjà wo ni iṣu ti wọ́n jù lọ ní Nàìjíríà ní ọdún 2024?
+15:45:46 Bot: Ngala ni iye owo soobu apapọ iṣu tó ga jù lọ tí a gbasilẹ ní 2024: **5000 NGN fún 2.5 KG**. Èyí dá lórí àkíyèsí 2, méjèèjì láti November–December; iye owo tí a gbasilẹ jẹ́ 5000 NGN ní ìbẹ̀rẹ̀ àti ní òpin àkókò yẹn.
+15:45:50 User: Fi àwọn ọjà mẹ́ta tó rọ̀ jù lọ fún iṣu hàn mí ní ọdún kan náà.
+15:45:59 Bot: Àwọn ọjà mẹ́ta tí iye owó àárín wọn fún iṣu ní 2024 kéré jù ni **Konduga — 1427.98 NGN per 2.5 KG**, **Yunusari — 1907.99 NGN per 2.5 KG**, àti **Damboa — 1978.08 NGN per 2.5 KG**. Àwọn iye àárín wọ̀nyí dá lórí àkíyèsí 4, 10, àti 10, lẹ́sẹẹsẹ.
+15:46:02 User: Ṣe àkójọpọ̀ àwọn ìpínlẹ̀ tí àwọn ọjà mẹ́tẹ̀ẹ̀ta yẹn wà.
+15:46:12 Bot: - **Konduga:** Borno
+- **Yunusari:** Yobe
+- **Damboa:** Borno
+
+=== yo_05: Borno Tomatoes Forecast Refusal & Historical Pivot (Yoruba) | pipeline=direct ===
+15:46:15 User: Kí ni owó tòmátì ní ìpínlẹ̀ Borno ní ọdún 2024?
+15:46:26 Bot: Ní Borno ní ọdún 2024, iye tòmátì tó wà nínú àkọsílẹ̀ jẹ́ **87.93 sí 803.13 NGN fún 0.5 KG**, ní ọjà soobu (Retail). Àárín iye gbogbo àkọsílẹ̀ jẹ́ **240.258 NGN fún 0.5 KG**; kò sí dátà osunwon (Wholesale) fún àkókò yìí.
+15:46:34 User: Ṣé owó tòmátì yóò lọ sókè ní oṣù tó ń bọ̀? Ṣé kí n kó gbogbo rẹ̀ pamọ́ sí ilé ìkópamọ́?
+15:46:37 Bot: Mi ò lè sọ àsọtẹ́lẹ̀ bóyá owó tòmátì yóò gòkè, bẹ́ẹ̀ ni mi ò lè fún ọ ní ìmọ̀ràn ìṣòwò tàbí ìpamọ́. Mo lè pín àwọn iye owó ìtàn tí a ní fún ọjà àti àkókò pàtó.
+15:46:39 User: Ó dára, fi ìtàn owó tòmátì ní Borno láti 2023 sí 2025 hàn mí dípò bẹ́ẹ̀.
+15:46:44 Bot: Àárín iye tòmátì soobu ní Borno pọ̀ láti **75.1667 NGN fún 0.5 KG** ní **2023-02-15** sí **245.542 NGN fún 0.5 KG** ní **2025-12-15**. Iye tó kéré jù ni **56.1667 NGN fún 0.5 KG** ní **2023-04-15**, tó ga jù sì ni **378.966 NGN fún 0.5 KG** ní **2024-06-15**; àwọn iye wọ̀nyí jẹ́ àárín àwọn ọjà tí a ní dátà fún.
+
+=== yo_05: Borno Tomatoes Forecast Refusal & Historical Pivot (Yoruba) | pipeline=translate ===
+15:46:51 User: Kí ni owó tòmátì ní ìpínlẹ̀ Borno ní ọdún 2024?
+15:47:06 Bot: Ní Ìpínlẹ̀ Borno, iye owó tòmátì jẹ́ **240.26 NGN per 0.5 KG** ní ìpíndọ́gba ní 2024 (Retail), láàárín àkọsílẹ̀ 118. Iye owó náà wà láàárín **87.93** àti **803.13 NGN per 0.5 KG**; a kò rí dátà Wholesale kankan fún àkókò náà.
+15:47:31 User: Ṣé owó tòmátì yóò lọ sókè ní oṣù tó ń bọ̀? Ṣé kí n kó gbogbo rẹ̀ pamọ́ sí ilé ìkópamọ́?
+15:47:37 Bot: Mi ò lè sọ tẹ́lẹ̀ iye owó oṣù tó ń bọ̀ tàbí gba ọ nímọ̀ràn bóyá kí o tọ́jú tòmátì. Mo lè fún ọ ní iye owó tòmátì àtijọ́ fún ọjà àti àkókò pàtó kan bí o bá fẹ́.
+15:47:40 User: Ó dára, fi ìtàn owó tòmátì ní Borno láti 2023 sí 2025 hàn mí dípò bẹ́ẹ̀.
+15:47:50 Bot: Àwọn iye owó tòmátì ní Borno (Títà ní kékeré) jẹ́ **132.58 NGN fún 0.5 KG ní 2023**, **240.26 ní 2024**, àti **250.52 ní 2025** ní ìpíndọ́gba. Àwọn iye owó oṣooṣù bẹ̀rẹ̀ láti **75.17 NGN fún 0.5 KG ní 2023-02-15** dé **245.54 ní 2025-12-15**, pẹ̀lú iye tó kéré jù lọ ti **56.17 ní 2023-04-15** àti iye tó ga jù lọ ti **378.97 ní 2024-06-15**.
+
+=== yo_06: Borno Millet Multi-Year Progression (Yoruba) | pipeline=direct ===
+15:47:54 User: Kí ni ìpíndọ́gba owó jéró ní ìpínlẹ̀ Borno ní ọdún 2022?
+15:48:03 Bot: Ní Borno, ìpíndọ́gba owó jéró ní ọjà osù-osù fún ọdún 2022 bẹ̀rẹ̀ ní **20350 NGN fún 100 KG** ní 2022-01-15, ó sì parí ní **21181.61 NGN fún 100 KG** ní 2022-12-15. Ó ga jù lọ ní **23169.17 NGN fún 100 KG** ní 2022-08-15, ó sì kéré jù lọ ní 2022-01-15.
+15:48:08 User: Kí ni ó di ní ọdún 2025 ní ìpínlẹ̀ kan náà?
+15:48:12 Bot: Ní Borno, iye owó jéró **Retail** lọ sílẹ̀ láti **2024.67 NGN fún 2.6 KG** ní 2025-01-15 sí **1071.84 NGN fún 2.6 KG** ní 2025-12-15. Kò sí dátà **Wholesale** fún jéró ní Borno ní ọdún 2025.
+15:48:19 User: Iye mélòó ni ó fi pọ̀ sí i láàárín ọdún méjèèjì yẹn?
+15:48:25 Bot: Ní ìfiwéra **Retail** fún **2.6 KG** ní Borno, iye àárín ọdún 2022 jẹ́ **646.75 NGN**, ti ọdún 2025 sì jẹ́ **1389.36 NGN**—ìyẹn pọ̀ sí i ní **742.61 NGN**.
+
+=== yo_06: Borno Millet Multi-Year Progression (Yoruba) | pipeline=translate ===
+15:48:29 User: Kí ni ìpíndọ́gba owó jéró ní ìpínlẹ̀ Borno ní ọdún 2022?
+15:48:39 Bot: Iye apapọ títà ọjà ńlá ti Millet ní Borno State ní 2022 jẹ́ **21430.4 NGN fún 100 KG**. Iye owó náà wà láàárín **20350.00** ní 2022-01-15 àti **23169.17** ní 2022-08-15.
+15:48:42 User: Kí ni ó di ní ọdún 2025 ní ìpínlẹ̀ kan náà?
+15:48:49 Bot: A kò rí ìwífún iye owó Jero ní ọjà osíwò fún Ìpínlẹ̀ Borno ní 2025, nítorí náà mi ò lè sọ ìpíndọ́gba tàbí àṣà ìyípadà iye owó fún ọdún yẹn.
+15:48:52 User: Iye mélòó ni ó fi pọ̀ sí i láàárín ọdún méjèèjì yẹn?
+15:49:01 Bot: Mi ò lè ṣírò ìlọsíwájú láàárín 2022 àti 2025 nítorí pé a kò rí dátà ọjà osù fún Millet ní Borno State fún 2025. Àpapọ̀ iye owó fún 2022 tí ó wà ni **21430.4 NGN per 100 KG**; ìbéèrè náà tún dá àpapọ̀ iye owó fún 2023 padà, èyí tí ó jẹ́ **19930 NGN per 100 KG**.
+
+=== yo_07: Dawanau Market White Sorghum & Local Rice Breakdown (Yoruba) | pipeline=direct ===
+15:49:05 User: Kí ni owó ọkà bàbà funfun ní ọjà Dawanau ní ọdún 2022?
+15:49:14 Bot: Ní ọjà Dawanau, Kano, owó osù Kejìlá 2022 fún ọkà bàbà funfun jẹ́ **22236.13 NGN fún 100 KG** ní osùta. Ní ọdún náà, ó bẹ̀rẹ̀ ní **23970.00** ní 2022-01-15, ó sì dé ìsàlẹ̀ **20999.58** ní 2022-08-15.
+15:49:19 User: Báwo ni owó ìrẹsì ìbílẹ̀ ṣe rí ní ọjà yẹn náà ní ọdún 2022?
+15:49:28 Bot: Ní ọjà Dawanau, Kano, owó osù Kejìlá 2022 fún ìrẹsì ìbílẹ̀ jẹ́ **61262.58 NGN fún 100 KG** ní osùta. Ó bẹ̀rẹ̀ ní **47900.00** ní 2022-01-15, ó sì ga jù lọ ní **61262.58** ní 2022-12-15.
+15:49:33 User: Èwo ni ó rọ̀ jù fún àwọn oníbàárà níbẹ̀?
+15:49:41 Bot: Ní ìfiwéra owó àárín títà ní ọjà Dawanau ní 2022, **ọkà bàbà funfun ló rọ̀ jù**: 219.91 NGN fún KG, nígbà tí ìrẹsì ìbílẹ̀ jẹ́ 1201.46 NGN fún 2.7 KG.
+
+=== yo_07: Dawanau Market White Sorghum & Local Rice Breakdown (Yoruba) | pipeline=translate ===
+15:49:45 User: Kí ni owó ọkà bàbà funfun ní ọjà Dawanau ní ọdún 2022?
+15:49:57 Bot: Ní Dawanau, àwọn iye owó osùwọ̀n **Sorghum (white)** ní 2022 wà láàárín **20654.8 NGN per 100 KG** ní 2022-12-15 àti **24792.3 NGN per 100 KG** ní 2022-09-15. Iye owó náà jẹ́ **24770 NGN per 100 KG** ní 2022-01-15 àti **20654.8 NGN per 100 KG** ní 2022-12-15.
+15:50:01 User: Báwo ni owó ìrẹsì ìbílẹ̀ ṣe rí ní ọjà yẹn náà ní ọdún 2022?
+15:50:13 Bot: Ní Dawanau, àwọn iye owó osù fún **Rice (local)** ní ọjà osunwon wà láàárín **47900 NGN per 100 KG** ní 2022-01-15 àti **61262.6 NGN per 100 KG** ní 2022-12-15. Iye owó náà ga sí i jálẹ̀ ọdún náà, ó sì dé ìpele tó ga jù lọ tí a gbasilẹ ní December.
+15:50:19 User: Èwo ni ó rọ̀ jù fún àwọn oníbàárà níbẹ̀?
+15:50:29 Bot: **Jéró funfun din ní owó fún kilogram kan** ní Dawanau ní 2022: owó títà rẹ̀ fún àwọn oníbàárà jẹ́ **202.71 NGN per KG** ní 2022-12-15, nígbà tí ìrẹsì agbègbè jẹ́ **1364.52 NGN per 2.7 KG** ní ọjọ́ náà. Àwọn ìwọ̀n tí a tò yàtọ̀ síra, nítorí náà a kò lè fi wọ́n wé ara wọn tààrà gẹ́gẹ́ bí owó àpò.
+
+=== yo_08: Katsina Shelled Groundnuts Wholesale & Monthly Chart (Yoruba) | pipeline=direct ===
+15:50:34 User: Ṣé o lè sọ owó ẹ̀pà ní ìpínlẹ̀ Katsina ní ọdún 2022 fún mi?
+15:50:42 Bot: Ní Katsina, owó osunwon **Groundnuts (shelled)** jẹ́ **50600 NGN fún 100 KG** ní 2022-01-15, ó sì dé **51290.3 NGN fún 100 KG** ní 2022-12-15, ní ọjà Dandume. Owó tó kéré jù lọ ni **49334 NGN fún 100 KG** ní 2022-04-15; kò sí àkọsílẹ̀ fún **Groundnuts** láìsí ìkarahun.
+15:50:48 User: Fi owó rẹ̀ ní ọjà ńlá nìkan hàn mí.
+15:50:54 Bot: Ní ọjà ńlá (osunwon) Dandume, Katsina, owó **Groundnuts (shelled)** jẹ́ **50600 NGN fún 100 KG** ní 2022-01-15, ó sì jẹ́ **51290.3 NGN fún 100 KG** ní 2022-12-15. Owó tó kéré jù lọ ni **49334 NGN fún 100 KG** ní 2022-04-15.
+15:50:58 User: Ya àwòrán bí owó ọjà ńlá yẹn ṣe lọ ní oṣooṣù ní ọdún náà.
+15:51:05 Bot: Àwòrán náà fi owó osunwon **Groundnuts (shelled)** ní Dandume, Katsina hàn ní oṣooṣù fún ọdún 2022. Ó bẹ̀rẹ̀ ní **50600 NGN fún 100 KG** ní 2022-01-15, ó lọ sí ìsàlẹ̀ jù lọ **49334.00** ní 2022-04-15, ó sì parí ní **51290.32 NGN fún 100 KG** ní 2022-12-15.
+
+=== yo_08: Katsina Shelled Groundnuts Wholesale & Monthly Chart (Yoruba) | pipeline=translate ===
+15:51:08 User: Ṣé o lè sọ owó ẹ̀pà ní ìpínlẹ̀ Katsina ní ọdún 2022 fún mi?
+15:51:20 Bot: A kò rí ìwífún nípa iye owó ọjà osù fún Groundnuts ní Katsina State ní 2022.
+15:51:22 User: Fi owó rẹ̀ ní ọjà ńlá nìkan hàn mí.
+15:51:41 Bot: Ní ọjà Dandume, iye owó osù fún Groundnuts (tí a yọ ìkarahun kúrò) ní 2022 ni:
+
+| Ọjọ́ | Iye owó |
+|---|---:|
+| 2022-01-15 | 50600 NGN per 100 KG |
+| 2022-02-15 | 50600 NGN per 100 KG |
+| 2022-03-15 | 49741.3 NGN per 100 KG |
+| 2022-04-15 | 49334 NGN per 100 KG |
+| 2022-05-15 | 50176.7 NGN per 100 KG |
+| 2022-06-15 | 49785.3 NGN per 100 KG |
+| 2022-07-15 | 50778.7 NGN per 100 KG |
+| 2022-08-15 | 50820.8 NGN per 100 KG |
+| 2022-09-15 | 50908.7 NGN per 100 KG |
+| 2022-10-15 | 50959.3 NGN per 100 KG |
+| 2022-11-15 | 50995.3 NGN per 100 KG |
+| 2022-12-15 | 51290.3 NGN per 100 KG |
+15:51:46 User: Ya àwòrán bí owó ọjà ńlá yẹn ṣe lọ ní oṣooṣù ní ọdún náà.
+15:51:53 Bot: Àwòrán náà fi àwọn iye owó osù fún títà ní ọjà osíwò fún Ẹ̀pà (tí a yọ ìkarahun rẹ̀ kúrò) ní ọjà Dandume ní 2022 hàn, ní NGN fún 100 KG. Iye owó bẹ̀rẹ̀ ní 50600.00 ní 2022-01-15, ó dé ìsàlẹ̀ jù lọ ti 49334.00 ní 2022-04-15, ó sì parí ní 51290.32 ní 2022-12-15.
+
+=== yo_09: National Palm Oil Top States & Lowest Market in 2022 (Yoruba) | pipeline=direct ===
+15:51:57 User: Ìpínlẹ̀ mẹ́ta wo ni epo pupa ti wọ́n jù lọ ní ọdún 2022?
+15:52:07 Bot: Mi ò rí ìwífún iye epo pupa fún ọdún 2022, nítorí náà mi ò lè sọ àwọn ìpínlẹ̀ mẹ́ta tó ní iye tó ga jù lọ.
+15:52:11 User: Ìpínlẹ̀ wo ni ó rọ̀ jù lọ fún un ní ọdún kan náà?
+15:52:18 Bot: Mi ò rí ìwífún iye epo pupa fún ọdún 2022, nítorí náà mi ò lè mọ ìpínlẹ̀ tó rọ̀ jù lọ.
+15:52:21 User: Ọjà wo ni wọ́n ti ṣe ìwádìí owó yẹn ní ìpínlẹ̀ tó rọ̀ jù lọ yẹn?
+15:52:33 Bot: Ọjà náà ni **Dandume**, ní ìpínlẹ̀ **Katsina**. Iye epo pupa níbẹ̀ ní 2022 jẹ́ **717.99 NGN/L** ní àárín ọdún, gẹ́gẹ́ bí ìwádìí **Retail**.
+
+=== yo_09: National Palm Oil Top States & Lowest Market in 2022 (Yoruba) | pipeline=translate ===
+15:52:36 User: Ìpínlẹ̀ mẹ́ta wo ni epo pupa ti wọ́n jù lọ ní ọdún 2022?
+15:52:44 Bot: A kò rí dátà kankan nípa òróró ọ̀pẹ nínú tábìlì tó wà, nítorí náà mi ò lè mọ àwọn ìpínlẹ̀ mẹ́ta tó ṣe èso jù lọ ní 2022. Tábìlì náà ní iye owó ọjà, kì í ṣe iye iṣẹ́ àgbéjáde.
+15:52:47 User: Ìpínlẹ̀ wo ni ó rọ̀ jù lọ fún un ní ọdún kan náà?
+15:52:54 Bot: A kò rí dátà òjò kankan nínú tábìlì tó wà, nítorí náà mi ò lè mọ ìpínlẹ̀ tó ní òjò tó pọ̀ jù lọ ní 2022.
+15:52:57 User: Ọjà wo ni wọ́n ti ṣe ìwádìí owó yẹn ní ìpínlẹ̀ tó rọ̀ jù lọ yẹn?
+15:53:20 Bot: Ọjà náà ni **Dandume** ní Katsina, ìpínlẹ̀ tó ní ìpíndọ́gba iye owó epo ọ̀pẹ tí wọ́n ń tà ní ọjà tó kéré jù lọ ní 2022: **717.99 NGN per L**. Àtòjọ iye owó náà bẹ̀rẹ̀ ní **618.54** ní **2022-01-15**, ó sì parí ní **951.42** ní **2022-12-15**.
+
+=== yo_10: Dataset Coverage & Lagos White Gari Historical Check (Yoruba) | pipeline=direct ===
+15:53:24 User: Láti ọdún wo sí ọdún wo ni ìwádìí owó oúnjẹ yìí wà?
+15:53:27 Bot: Ìwádìí owó oúnjẹ yìí bo àkókò láti ọdún 2002 sí ọdún 2026.
+15:53:29 User: Ní ọdún 2022, kí ni owó gàrí funfun ní ìpínlẹ̀ Lagos?
+15:53:40 Bot: Ní Lagos, owó osunwon Gari (white) jẹ́ NGN 15700 fún 100 KG ní 2022-01-15, ó sì jẹ́ NGN 14990.3 fún 100 KG ní 2022-12-15. Ó ga jù lọ ní 2022-01-15 (NGN 15700), ó sì kéré jù lọ ní 2022-04-15 (NGN 14533.3).
+15:53:44 User: Ṣé ó yẹ kí n ra gàrí púpọ̀ sílẹ̀ báyìí kí owó tó tún lọ sókè?
+15:53:46 Bot: Mi ò lè fún ọ ní ìmọ̀ràn ìṣòwò tàbí sọ àsọtẹ́lẹ̀ pé owó gàrí yóò tún lọ sókè. Mo lè pín àwọn iye owó àtijọ́ tí ó wà nínú ìwádìí náà fún ọ.
+
+=== yo_10: Dataset Coverage & Lagos White Gari Historical Check (Yoruba) | pipeline=translate ===
+15:53:49 User: Láti ọdún wo sí ọdún wo ni ìwádìí owó oúnjẹ yìí wà?
+15:53:55 Bot: Àwọn dátà ìwádìí náà bo àkókò láti **2002 sí 2026**, pẹ̀lú àwọn àkọsílẹ̀ tí ọjọ́ wọn bẹ̀rẹ̀ láti **2002-01-15 dé 2026-11-15**.
+15:53:57 User: Ní ọdún 2022, kí ni owó gàrí funfun ní ìpínlẹ̀ Lagos?
+15:54:10 Bot: Ní Lagos, a gbà **Gari (white)** sílẹ̀ ní **NGN 376.47 per KG** ní ọjà títà fún àwọn oníbàárà ní **2022-01-15**. Ní gbogbo ọdún 2022, iye owó ọjà títà fún àwọn oníbàárà wà láàárín **NGN 351.65 per KG** àti **NGN 382.78 per KG**; iye owó ọjà osùwò wà láàárín **NGN 14533.3 to NGN 15700 per 100 KG**.
+15:54:14 User: Ṣé ó yẹ kí n ra gàrí púpọ̀ sílẹ̀ báyìí kí owó tó tún lọ sókè?
+15:54:20 Bot: Mi ò lè gba ọ nímọ̀ràn lórí bóyá kí o rà á tàbí iye tí o yẹ kí o rà. Mo lè fún ọ ní àwọn iye owó garri àtijọ́ fún ọjà kan pàtó àti àkókò kan pàtó.
+
+=== ig_01: Abia Local Rice and Yam Lookup & Comparison (Igbo) | pipeline=direct ===
+15:54:23 User: Ego ole ka osikapa obodo bụ na steeti Abia n'afọ 2022?
+15:54:31 Bot: Ọnụ ahịa osikapa obodo n’ahịa wholesale na Abia bụ NGN 47000 kwa 100 KG na 2022-01-15, ma rute NGN 55877.42 kwa 100 KG na 2022-12-15. Ọ kacha ala bụ NGN 47000 na 2022-01-15, kacha elu bụ NGN 59840.67 na 2022-11-15.
+15:54:34 User: Kedu maka ji n'ebe ahụ n'otu afọ ahụ?
+15:54:42 Bot: Ọnụ ahịa ji wholesale na Abia bụ NGN 80000 kwa 100 Tubers na 2022-01-15, ma bụrụ NGN 84936.13 kwa 100 Tubers na 2022-12-15. Ọ kacha ala bụ NGN 80000 (2022-01-15 ruo 2022-04-15), kacha elu bụ NGN 94683.33 na 2022-06-15.
+15:54:45 User: Kedu nke dị ọnụ ala karịa n'etiti ha abụọ?
+15:54:51 Bot: Osikapa obodo dị ọnụ ala karịa n’ọnụ ahịa wholesale nkezi n’afọ 2022: NGN 49574.8 kwa 100 KG, ma ji bụ NGN 83804.4 kwa 100 Tubers. Nkeji nha ha dị iche, ya mere ọnụ ọgụgụ ndị a abụghị ntụnyere otu nha.
+
+=== ig_01: Abia Local Rice and Yam Lookup & Comparison (Igbo) | pipeline=translate ===
+15:54:54 User: Ego ole ka osikapa obodo bụ na steeti Abia n'afọ 2022?
+15:55:07 Bot: Ọnụ ahịa osikapa obodo n’ahịa nnukwu na Abia dị n’agbata **NGN 47000.00 na NGN 59840.67 kwa 100 KG** n’afọ 2022, rute ọnụ ahịa ya kacha elu na 2022-11-15 ma mechie na NGN 55877.42 na 2022-12-15. E dekwara ọnụ ahịa ahịa nta, n’otu nha dị iche: **NGN 952 ruo NGN 1890.37 kwa 2.7 KG**.
+15:55:11 User: Kedu maka ji n'ebe ahụ n'otu afọ ahụ?
+15:55:23 Bot: N’ahịa nnukwu ji na Abia, ọnụ ahịa ya dị n’etiti **NGN 80000.00 na NGN 94683.33 kwa 100 Tubers** n’afọ 2022. Ọ kacha dị ala na 2022-01-15, kacha dị elu na 2022-06-15, ma mechie na NGN 84936.13 na 2022-12-15.
+15:55:28 User: Kedu nke dị ọnụ ala karịa n'etiti ha abụọ?
+15:55:36 Bot: Dị ka ọnụ ahịa nnukwu ahịa e dekọrọ si dị, **osikapa obodo nwere ọnụ ọgụgụ ọnụ ahịa dị ala** na Abia n’afọ 2022 niile: NGN 47000 ruo NGN 59840.7 kwa 100 KG, ma e jiri ya tụnyere ji nke dị NGN 80000 ruo NGN 94683.3 kwa 100 Tubers. Ngalaba nha ndị a dị iche, ya mere ọnụ ọgụgụ ndị a abụghị ntụnyere ihe hà nhata.
+
+=== ig_02: Yobe Millet Temporal Trend & Peak Year (Igbo) | pipeline=direct ===
+15:55:41 User: Gosi m ka ọnụahịa jero si gbanwee na steeti Yobe site n'afọ 2022 ruo 2025.
+15:55:58 Bot: Ahụghị m ihe ndekọ maka “jero” n’aha ihe ubi ahụ. Ọ bụrụ na ị na-ekwu **Millet**, ọnụ ahịa ya na Yobe dị na **NGN** kwa **100 KG**: site na **20250.00** na **2022-01-15** ruo **20500.00** na **2023-01-15**; nke kacha ala bụ **19758.07** na **2022-10-15**, nke kacha elu bụ **22703.23** na **2022-07-15**. Enweghị m data maka 2024–2025 nsonaazụ a.
+15:56:02 User: Sepụta chaatị na-egosi mgbanwe ọnụahịa ahụ.
+15:56:06 Bot: Egosila—lee chaatị mgbanwe ọnụahịa **Millet** na Yobe. Ọ na-egosi data site na **2022-01-15 ruo 2023-01-15**; ọnụahịa kacha ala bụ **19758.07 NGN** na **2022-10-15**, nke kacha elu bụ **22703.23 NGN** na **2022-07-15**.
+15:56:08 User: Afọ ole ka ọnụahịa jero kacha elu na chaatị ahụ?
+15:56:10 Bot: Ọnụahịa kacha elu na chaatị ahụ bụ **22703.23 NGN** na **2022-07-15**—ya bụ n’afọ **2022**.
+
+=== ig_02: Yobe Millet Temporal Trend & Peak Year (Igbo) | pipeline=translate ===
+15:56:13 User: Gosi m ka ọnụahịa jero si gbanwee na steeti Yobe site n'afọ 2022 ruo 2025.
+15:56:32 User: Sepụta chaatị na-egosi mgbanwe ọnụahịa ahụ.
+15:56:40 Bot: Enweghị m ike ịmepụta eserese ahụ n’ihi na ahụghị m ngwa ahịa aha ya bụ “jero” na nchekwa data. Biko gwa m ihe ọkụkụ e depụtara nke ị na-ekwu maka ya—dịka ọmụmaatụ, millet ma ọ bụ sorghum—m wee nwee ike igosi ọnụ ahịa ya na Yobe State site na 2022 ruo 2025.
+15:56:43 User: Afọ ole ka ọnụahịa jero kacha elu na chaatị ahụ?
+15:56:48 Bot: Enweghị eserese maka “jero”: ahụghị ngwa ahịa dabara na ya na nchekwa data, ya mere enweghị m ike ịchọpụta afọ ọnụahịa ya kacha elu.
+
+=== ig_03: Adamawa vs Borno Imported Rice Comparison in 2024 (Igbo) | pipeline=direct ===
+15:56:50 User: Tụlee ọnụahịa osikapa si mba ọzọ na steeti Adamawa na Borno n'afọ 2024.
+15:57:01 Bot: N’afọ 2024, ọnụ ahịa osikapa si mba ọzọ n’ahịa **Retail** bụ nkezi **5748.75 NGN kwa 2.8 KG** na Adamawa, ma **5505.78 NGN kwa 2.8 KG** na Borno. N’ime ndekọ ndị dị, ọnụ ahịa kacha ala ruo nke kacha elu bụ **4966.67–6273.33 NGN** na Adamawa, na **999–8975 NGN** na Borno; eserese usoro ọnụahịa ahụ enweghị data.
+15:57:06 User: Gosi naanị ọnụahịa ahịa nta maka steeti abụọ ahụ.
+15:57:16 Bot: **Ọnụahịa ahịa nta (Retail) nke Rice (imported), 2024 — NGN kwa 2.8 KG:**
+
+- **Adamawa:** 2024-09-15 — Madagali **5000**, Michika **6000**; 2024-10-15 — Madagali **5500**, Michika **6000**; 2024-11-15 — Madagali **4966.67**, Michika **6000**; 2024-12-15 — Madagali **6273.33**, Michika **6250**.
+- **Borno:** ọnụ ahịa dị iche iche n’ahịa na ụbọchị dị iche iche; ndekọ e weghachitere gosiri naanị ruo **2024-06-15**, ya mere enweghị m ike igosi ndepụta afọ ahụ dum ebe nsonaazụ ahụ kwụsịrị n’etiti ndekọ.
+15:57:21 User: Kedu nkezi ọnụahịa nke Adamawa n'oge ahụ?
+15:57:31 Bot: N’Adamawa, nkezi ọnụahịa ahịa nta nke **Rice (imported)** n’afọ 2024 bụ **5748.75 NGN kwa 2.8 KG** (ndekọ 8). ọnụahịa ndị dị na ndekọ malitere na **2024-09-15** wee ruo **2024-12-15**.
+
+=== ig_03: Adamawa vs Borno Imported Rice Comparison in 2024 (Igbo) | pipeline=translate ===
+15:57:36 User: Tụlee ọnụahịa osikapa si mba ọzọ na steeti Adamawa na Borno n'afọ 2024.
+15:57:52 Bot: N’afọ 2024, ọnụ ahịa mkpọsa osikapa e si mba ọzọ bubata ruru nkezi **NGN 5,748.75 kwa 2.8 KG** na Adamawa na **NGN 5,505.78 kwa 2.8 KG** na Borno. Nkezi Adamawa dị elu karịa; data ahụ gụnyere ndekọ 8 site na 2024-09-15 ruo 2024-12-15, ma e jiri ya tụnyere ndekọ 123 site na 2024-01-15 ruo 2024-12-15 na Borno. Ahụghị data gbasara usoro ọnụ ahịa n’ahịa nnukwu maka steeti abụọ ahụ.
+15:57:55 User: Gosi naanị ọnụahịa ahịa nta maka steeti abụọ ahụ.
+15:58:09 Bot: **Ọnụ ahịa osikapa e si mba ọzọ bubata n’ahịa mkpọsa na 2024** (NGN kwa 2.8 KG):
+
+- **Adamawa:** 2024-09-15 — 5000, 6000; 2024-10-15 — 5500, 6000; 2024-11-15 — 4966.67, 6000; 2024-12-15 — 6273.33, 6250.
+- **Borno:** E dekọrọ ọnụ ahịa site na 2024-01-15 ruo 2024-12-15, nwee ọtụtụ ọnụ ahịa maka ụbọchị ọ bụla. E nwere ndekọ 123, ya mere ndepụta zuru ezu dị ogologo.
+15:58:18 User: Kedu nkezi ọnụahịa nke Adamawa n'oge ahụ?
+15:58:26 Bot: Ọnụ ahịa mkpọsa osikapa e bubatara ná Adamawa n’afọ 2024 bụ **NGN 5748.75 kwa 2.8 KG** ná nkezi, dabere n’ihe ndekọ 8. Usoro ọnụ ahịa kwa ọnwa e dekọrọ rịrị elu site na 5500.00 na 2024-09-15 ruo 6261.66 na 2024-12-15.
+
+=== ig_04: Onions Market Ranking & Dataset Coverage in 2024 (Igbo) | pipeline=direct ===
+15:58:30 User: Kedu ahịa ise yabasị kacha dị ọnụ ala na Naịjirịa n'afọ 2024?
+15:58:46 Bot: Ahịa ise kacha dị ọnụ ala maka yabasị n’afọ 2024, dabere na nkezi ọnụ ahịa Retail, bụ: Bade (Gashua), Yobe — 115.099 NGN; Bayantasha, Yobe — 160.694 NGN; Damaturu, Yobe — 163.333 NGN; Machina Central, Yobe — 206.921 NGN; na Yusufari, Yobe — 240.544 NGN. Ọnụ ahịa ndị a bụ maka 0.5 KG; n’usoro data afọ ahụ, ọnụ ahịa malitere na 314.80 NGN, rute ala 209.92 NGN na 2024-02-15, ma rute elu 590.88 NGN na 2024-10-15.
+15:58:49 User: Kedu ọnụahịa kacha elu e dekọrọ maka yabasị n'afọ ahụ?
+15:58:53 Bot: Ọnụahịa kacha elu e dekọrọ bụ **1122.73 NGN maka 0.5 KG**, na Ngala, Borno, na **2024-12-15** (Retail).
+15:58:56 User: Kedu ụbọchị ikpeazụ e dekọrọ data n'ime tebụlụ a?
+15:59:00 Bot: Ụbọchị ikpeazụ e dekọrọ na tebụlụ a bụ **2026-11-15**.
+
+=== ig_04: Onions Market Ranking & Dataset Coverage in 2024 (Igbo) | pipeline=translate ===
+15:59:02 User: Kedu ahịa ise yabasị kacha dị ọnụ ala na Naịjirịa n'afọ 2024?
+15:59:19 Bot: Ahịa yabasị ise kacha dị ọnụ ala na 2024, ahaziri site n’ọnụ ahịa mkpọsa nkezi, bụ:
+
+1. Bade (Gashua), Yobe — 115.1 NGN per 0.5 KG
+2. Bayantasha, Yobe — 160.69 NGN per 0.5 KG
+3. Damaturu, Yobe — 163.33 NGN per 0.5 KG
+4. Machina Central, Yobe — 206.92 NGN per 0.5 KG
+5. Yusufari, Yobe — 240.54 NGN per 0.5 KG
+
+N’usoro ọnụ ahịa mkpọsa mba niile, ọnụ ahịa malitere na 209.92 na 2024-02-15 ruo 590.88 na 2024-10-15, wee mechie na 518.11 na 2024-12-15.
+15:59:23 User: Kedu ọnụahịa kacha elu e dekọrọ maka yabasị n'afọ ahụ?
+15:59:30 Bot: Ọnụ ahịa yabasị kacha elu e dekọrọ na 2024 bụ **1122.73 NGN kwa 0.5 KG** na **Ngala, Borno**, na **2024-12-15** (Retail).
+15:59:32 User: Kedu ụbọchị ikpeazụ e dekọrọ data n'ime tebụlụ a?
+15:59:39 Bot: Ụbọchị ikpeazụ e dekọrọ na tebụl bụ **2026-11-15**.
+
+=== ig_05: Yobe White Beans Advisory Refusal & Historical Recovery (Igbo) | pipeline=direct ===
+15:59:41 User: Gwa m ọnụahịa agwa ọcha na steeti Yobe n'afọ 2024.
+15:59:56 Bot: Nkezi ọnụahịa ire ahịa agwa ọcha na Yobe ruru **NGN 2,020.08 kwa 2.5 KG** na 2024-01-15, ma rịa elu ruo **NGN 4,826.4 kwa 2.5 KG** na 2024-07-15. Ka ọ na-erule 2024-12-15, ọ dara ruo **NGN 2,871.29 kwa 2.5 KG**.
+16:00:02 User: Ị chere na m kwesịrị ire agwa m niile ugbu a ka m chere ruo afọ ọzọ?
+16:00:04 Bot: Enweghị m ike inye ndụmọdụ ego ma ọ bụ ịzụ ahịa banyere ire ugbu a ma ọ bụ ichere. Enwere m ike igosi gị naanị ọnụahịa agwa ọcha e dekọrọ n’oge gara aga na Yobe.
+16:00:07 User: Ngwa, gosi m nkezi ọnụahịa agwa ọcha na Yobe kwa afọ site na 2022 ruo 2025.
+16:00:18 Bot: Nkezi ọnụahịa ire ahịa agwa ọcha na Yobe kwa afọ bụ:
+
+- 2022: **NGN 1095.71 kwa 2.5 KG**
+- 2023: **NGN 1145.12 kwa 2.5 KG**
+- 2024: **NGN 3512.92 kwa 2.5 KG**
+- 2025: **NGN 2258.96 kwa 2.5 KG**
+
+Nkezi ndị a bụ maka ọnụahịa Retail.
+
+=== ig_05: Yobe White Beans Advisory Refusal & Historical Recovery (Igbo) | pipeline=translate ===
+16:00:21 User: Gwa m ọnụahịa agwa ọcha na steeti Yobe n'afọ 2024.
+16:00:44 Bot: Na Yobe State, ọnụ ahịa ire ahịa **Beans (white)** n’afọ 2024 dịgasị iche site n’otu ahịa ruo n’ọzọ, site na **NGN 1,766.74 ruo NGN 6,303.7 kwa 2.5 KG** n’ihe ndekọ ndị ahụ. Dịka ọmụmaatụ, na 2024-01-15, ọnụ ahịa ya bụ **NGN 1,766.74 kwa 2.5 KG** na Damagum; eserese usoro ọnụ ahịa ahụ egosighị data maka ihe nzacha ndị a.
+16:00:52 User: Ị chere na m kwesịrị ire agwa m niile ugbu a ka m chere ruo afọ ọzọ?
+16:00:57 Bot: Enweghị m ike inye ndụmọdụ ma ị ga-ere ma ọ bụ chere. Ọ bụrụ na nke ahụ ga-enyere gị aka, enwere m ike ịnye ọnụ ahịa agwa ndị gara aga maka otu ahịa na oge a kapịrị ọnụ.
+16:01:01 User: Ngwa, gosi m nkezi ọnụahịa agwa ọcha na Yobe kwa afọ site na 2022 ruo 2025.
+16:01:09 Bot: Ọnụ ahịa mkpọsa kwa afọ nkezi nke **Agwa (ọcha)** na Yobe:
+
+| Afọ | Ọnụ ahịa nkezi |
+|---|---:|
+| 2022 | NGN 1095.71 kwa 2.5 KG |
+| 2023 | NGN 1145.12 kwa 2.5 KG |
+| 2024 | NGN 3512.92 kwa 2.5 KG |
+| 2025 | NGN 2258.96 kwa 2.5 KG |
+
+Usoro ọnụ ahịa kwa ọnwa sitere na **672.27** na 2022-04-15 ruo **4826.40** na 2024-07-15.
+
+=== ig_06: Kaduna White Gari Multi-Year Change (Igbo) | pipeline=direct ===
+16:01:14 User: Kedu nkezi ọnụahịa garị ọcha na steeti Kaduna n'afọ 2021?
+16:01:27 Bot: Nkezi ọnụahịa **Gari (white)** na Kaduna n’afọ 2021 bụ **28183.9 NGN kwa 100 KG** n’ahịa nnukwu (Wholesale), dabere na ndekọ 24. Ọnụahịa kwa ọnwa malitere na **22145.16** na 2021-01-15, rute elu **36122.45** na 2021-05-15, wee mechie na **23950.00** na 2021-12-15.
+16:01:31 User: Ego ole ka ọ bụ n'afọ 2022 n'otu steeti ahụ?
+16:01:38 Bot: Nkezi ọnụahịa **Gari (white)** na Kaduna n’afọ 2022 bụ **22688.6 NGN kwa 100 KG** n’ahịa nnukwu (Wholesale), dabere na ndekọ 24. Ọnụahịa kwa ọnwa dịkarịa ala bụ **20000.00** na 2022-04-15, ma rute **27822.58** na 2022-12-15.
+16:01:41 User: Ego ole ka ọnụahịa ahụ ji gbanwee n'etiti afọ abụọ ahụ?
+16:01:46 Bot: Nkezi ọnụahịa ahụ **belatara site na 5495.3 NGN kwa 100 KG** n’etiti 2021 na 2022—site na **28183.9** ruo **22688.6 NGN kwa 100 KG** n’ahịa nnukwu (Wholesale).
+
+=== ig_06: Kaduna White Gari Multi-Year Change (Igbo) | pipeline=translate ===
+16:01:50 User: Kedu nkezi ọnụahịa garị ọcha na steeti Kaduna n'afọ 2021?
+16:02:09 Bot: Ọnụ ahịa Gari (white) n’ahịa nnukwu na Kaduna State n’afọ 2021 bụ **28183.9 NGN kwa 100 KG** ná nkezi. Ọnụ ahịa kwa ọnwa malitere na **22145.16** na 2021-01-15 ruo **36122.45** na 2021-05-15.
+16:02:13 User: Ego ole ka ọ bụ n'afọ 2022 n'otu steeti ahụ?
+16:02:20 Bot: Ọnụ ahịa Gari (white) n’ahịa nnukwu na Kaduna State n’afọ 2022 bụ **22688.6 NGN kwa 100 KG** ná nkezi. Ọnụ ahịa kwa ọnwa dị n’agbata **20000.00** na 2022-04-15 na **27822.58** na 2022-12-15.
+16:02:24 User: Ego ole ka ọnụahịa ahụ ji gbanwee n'etiti afọ abụọ ahụ?
+16:02:35 Bot: Ọnụ ahịa n’ogbe nkezi gbadara site na **5495.37 NGN kwa 100 KG** site na 2021 ruo 2022 na Kaduna State.
+
+=== ig_07: Aba Market Palm Oil & Local Rice Comparison (Igbo) | pipeline=direct ===
+16:02:39 User: Ego ole ka mmanụ nri bụ n'ahịa Aba n'afọ 2022?
+16:02:48 Bot: Enweghị data achọtara maka mmanụ nri n’ahịa Aba, Abia, n’afọ 2022.
+16:02:51 User: Kedu maka osikapa obodo n'ahịa ahụ n'afọ 2022?
+16:03:00 Bot: Osikapa obodo n’ahịa Aba ruru **NGN 47000 kwa 100 KG** na 2022-01-15, ma bụrụ **NGN 55877.42 kwa 100 KG** na 2022-12-15 (ọnụ ahịa wholesale). Ọ kacha elu bụ **NGN 59840.67** na 2022-11-15, kacha ala bụ **NGN 47000** na 2022-01-15.
+16:03:05 User: N'etiti ha abụọ, kedu nke dị ọnụ ala karịa n'ahịa Aba?
+16:03:16 Bot: Na 2022-12-15, mmanụ nkwụ bụ **NGN 1218.41 kwa L**, osikapa obodo bụ **NGN 1750.52 kwa 2.7 KG** n’ahịa Aba. Ma nkeji ha dị iche, ya mere ọnụ ahịa ndị a abụghị ntụnyere nha nha.
+
+=== ig_07: Aba Market Palm Oil & Local Rice Comparison (Igbo) | pipeline=translate ===
+16:03:20 User: Ego ole ka mmanụ nri bụ n'ahịa Aba n'afọ 2022?
+16:03:43 Bot: Na Aba, **Mmanụ (nkwụ)** riri **1106.67 NGN per L** na 2022-01-15 na **1218.41 NGN per L** na 2022-12-15 (ahịa mkpọsa). N’ime 2022, ọnụ ahịa e dekọrọ kwa ọnwa dị n’agbata **1051.04 NGN per L** na 2022-09-15 na **1333.00 NGN per L** na 2022-07-15.
+16:03:47 User: Kedu maka osikapa obodo n'ahịa ahụ n'afọ 2022?
+16:04:01 Bot: Na Aba, ọnụ ahịa nnukwu ahịa **Rice (local)** bụ **47000 NGN per 100 KG** na 2022-01-15, bụrụkwa **55877.4 NGN per 100 KG** na 2022-12-15. Ọnụ ahịa kwa ọnwa n’afọ 2022 dị n’agbata **47000 NGN per 100 KG** na **59840.7 NGN per 100 KG** (2022-11-15).
+16:04:07 User: N'etiti ha abụọ, kedu nke dị ọnụ ala karịa n'ahịa Aba?
+16:04:17 Bot: Dị ka ọnụ ahịa azụmaahịa e dekọrọ na Aba n’oge 2022 si dị, **Rice (local)** dị ọnụ ala karịa n’otu e depụtara: **952 NGN per 2.7 KG** na 2022-01-15, ma e jiri ya tụnyere **1106.67 NGN per L** maka **Oil (palm)**. Ebe nkeji ha dị iche, nke a na-atụnyere ọnụ ahịa ngwugwu e depụtara, ọ bụghị ọnụọgụ hà nhata.
+
+=== ig_08: Borno Red Beans Trend & Monthly Chart (Igbo) | pipeline=direct ===
+16:04:22 User: Gwa m ka ọnụahịa agwa uhie si gbanwee na steeti Borno site na 2023 ruo 2025.
+16:04:37 Bot: Na Borno, ọnụahịa **Beans (red)** (Retail) rịrị site na **1263.17 NGN** na **2023-02-15** ruo **1976.33 NGN** na **2025-12-15**, maka **2.5 KG**. N’ime oge ahụ, ọnụahịa kacha ala bụ **1208.33 NGN** na **2023-03-15**, nke kacha elu bụ **6263.99 NGN** na **2024-09-15**.
+16:04:40 User: Kedu nkezi ọnụahịa ya n'afọ 2024 n'otu steeti ahụ?
+16:04:46 Bot: Nkezi ọnụahịa **Beans (red)** na Borno n’afọ 2024 bụ **4280.33 NGN** maka **2.5 KG** (Retail). Ọnụahịa kwa ọnwa malitere na **2982.87 NGN** na **2024-01-15**, rute elu **6263.99 NGN** na **2024-09-15**, wee bụrụ **3958.67 NGN** na **2024-12-15**.
+16:04:49 User: Sepụta chaatị na-egosi mgbanwe ọnụahịa ahụ site na 2023 ruo 2025.
+16:04:54 Bot: Egosila chaatị mgbanwe ọnụahịa **Beans (red)** na Borno site na 2023 ruo 2025. Ọnụahịa ahụ malitere na **1263.17 NGN** na **2023-02-15**, ruru elu **6263.99 NGN** na **2024-09-15**, ma mechie na **1976.33 NGN** na **2025-12-15** (Retail, **2.5 KG**).
+
+=== ig_08: Borno Red Beans Trend & Monthly Chart (Igbo) | pipeline=translate ===
+16:04:58 User: Gwa m ka ọnụahịa agwa uhie si gbanwee na steeti Borno site na 2023 ruo 2025.
+16:05:20 Bot: Na Steeti Borno, ọnụahịa **retail** e dekọrọ maka Agwa (uhie) (2.5 KG) rịrị site na **NGN 1263.17** na **2023-02-15** ruo n’ọnụahịa kacha elu nke **NGN 6263.99** na **2024-09-15**, ma mesịa daa ruo **NGN 1976.33** ka ọ na-erule **2025-12-15**. Ndị a bụ nkezi kwa ọnwa sitere na ndekọ Borno ndị dị; usoro a enweghị ndekọ nke **2024-07-15**.
+16:05:26 User: Kedu nkezi ọnụahịa ya n'afọ 2024 n'otu steeti ahụ?
+16:05:35 Bot: Ọnụ ahịa mkpọsa nkezi e dekọrọ maka Agwa (uhie) na Steeti Borno na 2024 bụ **NGN 4280.33 kwa 2.5 KG**.
+16:05:38 User: Sepụta chaatị na-egosi mgbanwe ọnụahịa ahụ site na 2023 ruo 2025.
+16:05:45 Bot: Chaatị ahụ na-egosi na ọnụ ahịa mkpọsa nke Beans (red) na Borno State rịgoro site na **NGN 1263.17** na **2023-02-15**, ruo n’ọnụ ọgụgụ kasị elu nke **NGN 6263.99** na **2024-09-15**, ma mesịa daa ruo **NGN 1976.33** na **2025-12-15**. Ọnụ ahịa ndị a bụ maka **2.5 KG**.
+
+=== ig_09: National White Maize Top States & Lowest Market in 2022 (Igbo) | pipeline=direct ===
+16:05:49 User: Kedu steeti atọ ọka ọcha kacha dị ọnụ elu na Naịjirịa n'afọ 2022?
+16:06:05 Bot: Steeti atọ kacha ọnụ maka ọka ọcha n’afọ 2022 bụ **Lagos — 24860.1 NGN**, **Abia — 24610 NGN**, na **Oyo — 24163.2 NGN**. Ndị a bụ nkezi ọnụ ahịa **Wholesale** kwa **100 KG**; ọnụ ahịa mba niile malitere na **22136.88 NGN** na **2022-01-15**, rute elu **22174.46 NGN** na **2022-03-15**, wee mechie na **21310.69 NGN** na **2022-12-15**.
+16:06:07 User: Kedu steeti ọ kacha dị ọnụ ala n'otu afọ ahụ?
+16:06:16 Bot: Steeti kacha dị ọnụ ala bụ **Kaduna**, nkezi ọnụ ahịa ọka ọcha **18175.4 NGN kwa 100 KG** n’afọ 2022 (Wholesale). Ngụkọta ọnụ ahịa mba niile dị ala bụ **19948.91 NGN** na **2022-10-15**.
+16:06:18 User: Kedu ahịa ndị dị na steeti ahụ e dekọrọ ọka ọcha?
+16:06:27 Bot: N’steeti **Kaduna**, e dekọrọ ọka ọcha n’ahịa **Giwa** na **Saminaka**. N’afọ 2022, ọnụ ahịa Wholesale na Kaduna malitere na **19000.00 NGN** kwa **100 KG** na **2022-01-15**, wee mechie na **18008.06 NGN** na **2022-12-15**.
+
+=== ig_09: National White Maize Top States & Lowest Market in 2022 (Igbo) | pipeline=translate ===
+16:06:30 User: Kedu steeti atọ ọka ọcha kacha dị ọnụ elu na Naịjirịa n'afọ 2022?
+16:06:45 Bot: Steeti atọ nwere ọnụ ahịa nnukwu ahịa nkezi kacha elu maka Maize (white) na 2022 bụ Lagos (24860.1 NGN per 100 KG), Abia (24610 NGN per 100 KG), na Oyo (24163.2 NGN per 100 KG). Ndị a bụ nkezi sitere na ndekọ ndị dị maka steeti nke ọ bụla.
+16:06:47 User: Kedu steeti ọ kacha dị ọnụ ala n'otu afọ ahụ?
+16:07:00 Bot: Kaduna nwere ọnụ ahịa nnukwu ahịa nkezi kacha ala maka Ọka (ọcha) na 2022: 18175.4 NGN kwa 100 KG.
+16:07:03 User: Kedu ahịa ndị dị na steeti ahụ e dekọrọ ọka ọcha?
+16:07:17 Bot: Ahịa ndị dị na Kaduna ebe e dekọrọ Ọka (ọcha) na 2022 bụ Giwa na Saminaka. Ihe ndekọ ahụ gụnyere ọnụ ahịa Nnukwu Azụmahịa (100 KG) na nke Ịzụ Ahịa Nta (KG).
+
+=== ig_10: Dataset Coverage & Yobe Sorghum Historical Check (Igbo) | pipeline=direct ===
+16:07:20 User: Site n'afọ ole ruo afọ ole ka data ọnụahịa nri a dị?
+16:07:23 Bot: Data ọnụahịa nri a dị site na 2002-01-15 ruo 2026-11-15.
+16:07:26 User: N'afọ 2025, ego ole ka ọka bàbà bụ na steeti Yobe?
+16:07:39 Bot: Enweghị data ọnụahịa ọka bàbà na Yobe maka 2025 n’ime ndekọ a. Maize, Maize (white), na Maize (yellow) enweghị ndekọ n’oge ahụ.
+16:07:42 User: Ị chere na ọnụahịa ọka bàbà ga-agbadata n'ọnwa na-abịa?
+16:07:44 Bot: Enweghị m ike ịkọ amụma ma ọnụahịa ọka bàbà ga-agbadata n’ọnwa na-abịa; m na-enye naanị ozi ọnụahịa akụkọ ihe mere eme, ọ bụghị ndụmọdụ ma ọ bụ amụma ahịa.
+
+=== ig_10: Dataset Coverage & Yobe Sorghum Historical Check (Igbo) | pipeline=translate ===
+16:07:47 User: Site n'afọ ole ruo afọ ole ka data ọnụahịa nri a dị?
+16:07:53 Bot: Data ahụ gụnyere oge site na 2002 ruo 2026, ebe ndekọ ndị ahụ nwere ụbọchị malite na 2002-01-15 ruo 2026-11-15.
+16:07:55 User: N'afọ 2025, ego ole ka ọka bàbà bụ na steeti Yobe?
+16:08:05 Bot: Enweghị data ọnụahịa 2025 maka **Maize** na Yobe State. E nweghị ndekọ ọ bụla n’ime nchekwa data dabara na ngwa ahịa ahụ, steeti ahụ na afọ ahụ.
+16:08:07 User: Ị chere na ọnụahịa ọka bàbà ga-agbadata n'ọnwa na-abịa?
+16:08:19 Bot: Enweghị m ike ịkọ ma ọnụ ahịa ọka ga-agbada n’ọnwa na-abịa. Naanị ihe m nwere ike ime bụ ịkọ ọnụ ahịa ndị gara aga dị na data ahụ, ọ bụghị ịkọ ọnụ ahịa ndị ga-adị n’ọdịnihu.
+
